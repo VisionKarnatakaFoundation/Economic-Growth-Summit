@@ -1,0 +1,3739 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Economic Growth Summit 2026</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="summit-fonts.css" rel="stylesheet">
+    
+    <style>
+        /* All existing CSS styles remain unchanged */
+        :root {
+            --primary-color: #0A2463;
+            --secondary-color: #3E92CC;
+            --accent-color: #FF5200;
+            --accent-light: #FF8C42;
+            --light-color: #F8F9FA;
+            --dark-color: #1A1A2E;
+            --gradient-1: linear-gradient(135deg, #0A2463 0%, #3E92CC 100%);
+            --gradient-2: linear-gradient(135deg, #FF5200 0%, #FF8C42 100%);
+            --gradient-3: linear-gradient(135deg, #0A2463 0%, #1E3A8A 100%);
+            --gradient-4: linear-gradient(135deg, #3E92CC 0%, #7FCDCD 100%);
+            --gradient-5: linear-gradient(135deg, #8E2DE2 0%, #4A00E0 100%);
+            --gradient-6: linear-gradient(135deg, #00B09B 0%, #96C93D 100%);
+            
+            /* Light mode variables */
+            --bg-color: #f0f2f5;
+            --text-color: #1A1A2E;
+            --card-bg: rgba(255, 255, 255, 0.95);
+            --section-bg-light: #ffffff;
+            --section-bg-dark: #1a1a2e;
+            --footer-bg: var(--primary-color);
+            --heading-color: #0A2463;
+            --subheading-color: #555;
+            --paragraph-color: #333;
+            --border-color: #e0e0e0;
+            --table-row-hover: rgba(62, 146, 204, 0.1);
+            --table-row-even: rgba(62, 146, 204, 0.05);
+            --card-border: #0A2463;
+            --icon-gradient: linear-gradient(135deg, #0A2463 0%, #3E92CC 100%);
+        }
+        
+        /* Dark mode variables */
+        body.dark-mode {
+            --bg-color: #1a1a2e;
+            --text-color: #f0f2f5;
+            --card-bg: rgba(30, 30, 50, 0.95);
+            --section-bg-light: #1e1e2e;
+            --section-bg-dark: #1a1a2e;
+            --footer-bg: #0A2463;
+            --heading-color: #f0f2f5;
+            --subheading-color: #ccc;
+            --paragraph-color: #e0e0e0;
+            --border-color: #444;
+            --table-row-hover: rgba(62, 146, 204, 0.2);
+            --table-row-even: rgba(62, 146, 204, 0.1);
+            --card-border: #3E92CC;
+            --icon-gradient: linear-gradient(135deg, #FF5200 0%, #FF8C42 100%);
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Roboto', sans-serif;
+            color: var(--text-color);
+            line-height: 1.6;
+            background-color: var(--bg-color);
+            overflow-x: hidden;
+            transition: background-color 0.3s ease, color 0.3s ease;
+        }
+        
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 600;
+            color: var(--heading-color);
+        }
+        
+        /* Paragraph and description font styling - INCREASED FONT SIZE */
+        p, .section-subtitle, .audience-content p, .usp-item p, .icon-box p, .strapline-text, .speaker-title, .card-body-custom p {
+            font-size: 19px;
+            font-weight: 600;
+            color: var(--paragraph-color);
+        }
+        
+        .section-subtitle {
+            color: var(--subheading-color) !important;
+        }
+        
+        /* Dark mode toggle styling */
+        .dark-mode-toggle {
+            position: relative;
+            width: 60px;
+            height: 30px;
+            background-color: #ccc;
+            border-radius: 30px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+            margin-left: 15px;
+        }
+        
+        .dark-mode-toggle.active {
+            background-color: #3E92CC;
+        }
+        
+        .dark-mode-toggle-slider {
+            position: absolute;
+            top: 3px;
+            left: 3px;
+            width: 24px;
+            height: 24px;
+            background-color: white;
+            border-radius: 50%;
+            transition: transform 0.3s;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .dark-mode-toggle.active .dark-mode-toggle-slider {
+            transform: translateX(30px);
+        }
+        
+        .dark-mode-toggle i {
+            font-size: 14px;
+            color: #FF5200;
+        }
+        
+        /* Scrollbar Styling */
+        ::-webkit-scrollbar {
+            width: 10px;
+        }
+        
+        ::-webkit-scrollbar-track {
+            background: #f1f1f1;
+        }
+        
+        ::-webkit-scrollbar-thumb {
+            background: var(--secondary-color);
+            border-radius: 5px;
+        }
+        
+        ::-webkit-scrollbar-thumb:hover {
+            background: var(--primary-color);
+        }
+        
+        /* Header Styles */
+        .navbar {
+            background: rgba(10, 36, 99, 0.95);
+            backdrop-filter: blur(10px);
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+            padding: 15px 0;
+            z-index: 1000;
+        }
+        
+        .navbar-brand {
+            font-weight: 700;
+            color: white !important;
+            font-size: 1.5rem;
+            display: flex;
+            align-items: center;
+            line-height: 1.2;
+        }
+        
+        .navbar-brand i {
+            background: var(--gradient-2);
+            padding: 8px;
+            border-radius: 50%;
+            margin-right: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+        
+        .navbar-nav .nav-link {
+            color: white !important;
+            margin: 0 10px;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            position: relative;
+           /* padding: 8px 15px !important; */
+            border-radius: 30px;
+        }
+        
+        .navbar-nav .nav-link:hover {
+            background-color: rgba(255, 255, 255, 0.1);
+            transform: translateY(-2px);
+        }
+        
+        .navbar-nav .nav-link.active {
+            background-color: rgba(255, 255, 255, 0.2);
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+        
+        .navbar-toggler {
+            border: none;
+            padding: 4px 8px;
+        }
+        
+        .navbar-toggler:focus {
+            box-shadow: none;
+        }
+        
+        .navbar-toggler-icon {
+            background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%28255, 255, 255, 0.8%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+        }
+        
+        /* Hero Section */
+        .hero-section {
+            background: #5D8AA8; /* Light blue but not too light */
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            color: white;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+            padding-top: 120px;
+        }
+        
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            padding: 0;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .hero-content h1 {
+            font-size: 4rem;
+            font-weight: 700;
+            margin-bottom: 30px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+            animation: fadeInDown 1s ease;
+            color: white;
+        }
+        
+        .hero-content .lead {
+            font-size: 1.8rem;
+            font-weight: 300;
+            margin-bottom: 30px;
+            animation: fadeInUp 1s ease;
+            color: white;
+        }
+        
+        .hero-details {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            margin-top: 40px;
+            animation: fadeInUp 1.2s ease;
+            justify-content: center;
+        }
+        
+        .hero-detail-item {
+            display: flex;
+            align-items: center;
+            background-color: rgba(255, 255, 255, 0.15);
+            padding: 20px 25px;
+            border-radius: 50px;
+            backdrop-filter: blur(5px);
+            transition: all 0.3s ease;
+        }
+        
+        .hero-detail-item:hover {
+            background-color: rgba(255, 255, 255, 0.25);
+            transform: translateY(-5px);
+        }
+        
+        .hero-detail-item i {
+            font-size: 1.8rem;
+            color: white;
+            background: var(--gradient-2);
+            width: 50px;
+            height: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            margin-right: 15px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+        
+        .hero-buttons {
+            margin-top: 30px;
+            animation: fadeInUp 1.4s ease;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        
+        .btn-hero {
+            padding: 15px 35px;
+            font-weight: 600;
+            border-radius: 50px;
+            margin-right: 15px;
+            margin-bottom: 15px;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            display: inline-flex;
+            align-items: center;
+            font-size: 1.1rem;
+        }
+        
+        .btn-hero i {
+            margin-right: 10px;
+        }
+        
+        .btn-primary-custom {
+            background: var(--gradient-2);
+            color: white;
+            border: none;
+        }
+        
+        .btn-primary-custom:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(255, 82, 0, 0.4);
+            color: white;
+        }
+        
+        .btn-outline-custom {
+            background-color: transparent;
+            color: white;
+            border: 2px solid white;
+        }
+        
+        .btn-outline-custom:hover {
+            background-color: white;
+            color: var(--primary-color);
+            transform: translateY(-3px);
+        }
+        
+        /* Countdown Timer Styles */
+        .countdown-timer {
+            margin: 30px 0;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        
+        .countdown-item {
+            background-color: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(5px);
+            border-radius: 10px;
+            padding: 15px;
+            min-width: 100px;
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+        
+        .countdown-item:hover {
+            background-color: rgba(255, 255, 255, 0.25);
+            transform: translateY(-5px);
+        }
+        
+        .countdown-number {
+            font-size: 2.5rem;
+            font-weight: 700;
+            display: block;
+            color: white;
+        }
+        
+        .countdown-label {
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            color: rgba(255, 255, 255, 0.8);
+        }
+        
+        /* Floating Elements */
+        .floating-element {
+            position: absolute;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(5px);
+            animation: float 6s ease-in-out infinite;
+            z-index: 0;
+        }
+        
+        .floating-element:nth-child(1) {
+            width: 100px;
+            height: 100px;
+            top: 10%;
+            left: 5%;
+            animation-delay: 0s;
+        }
+        
+        .floating-element:nth-child(2) {
+            width: 150px;
+            height: 150px;
+            bottom: 10%;
+            right: 5%;
+            animation-delay: 1s;
+        }
+        
+        .floating-element:nth-child(3) {
+            width: 80px;
+            height: 80px;
+            top: 50%;
+            right: 10%;
+            animation-delay: 2s;
+        }
+        
+        /* Tooltip for venue button - Simple approach */
+        .venue-tooltip {
+            position: relative;
+        }
+
+        .venue-tooltip .tooltiptext {
+            visibility: hidden;
+            width: 120px;
+            background-color: #ff7e33;
+            color: #fff;
+            text-align: center;
+            border-radius: 6px;
+            padding: 5px;
+            position: absolute;
+            z-index: 1000;
+            bottom: 125%;
+            left: 50%;
+            margin-left: -60px;
+            opacity: 0;
+            transition: opacity 0.3s;
+            font-size: 14px;
+            font-weight: normal;
+        }
+
+        .venue-tooltip:hover .tooltiptext {
+            visibility: visible;
+            opacity: 1;
+        }
+
+        .venue-tooltip .tooltiptext::after {
+            content: "";
+            position: absolute;
+            top: 100%;
+            left: 50%;
+            margin-left: -5px;
+            border-width: 5px;
+            border-style: solid;
+            border-color: rgba(0, 0, 0, 0.8) transparent transparent transparent;
+        }
+        
+        /* Section Styles */
+        .section {
+            padding: 80px 0;
+            position: relative;
+        }
+        
+        .section.bg-light {
+            background: var(--section-bg-light);
+            backdrop-filter: blur(10px);
+        }
+        
+        .section-title {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 50px;
+            position: relative;
+            padding-bottom: 15px;
+            text-align: center;
+            color: var(--heading-color);
+        }
+        
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100px;
+            height: 4px;
+            background: var(--gradient-2);
+            border-radius: 2px;
+        }
+        
+        .section-subtitle {
+            font-size: 1.2rem;
+            color: var(--subheading-color);
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto 50px;
+        }
+        
+        /* Card Styles */
+        .custom-card {
+            border: none;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            transition: all 0.4s ease;
+            height: 100%;
+            overflow: hidden;
+            background-color: var(--card-bg);
+            backdrop-filter: blur(10px);
+            position: relative;
+            border: 1px solid var(--card-border);
+        }
+        
+        .custom-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 5px;
+            background: var(--gradient-1);
+            border-radius: 15px 15px 0 0;
+        }
+        
+        .custom-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+        }
+        
+        .card-header-custom {
+            background: var(--gradient-1);
+            color: white;
+            font-weight: 600;
+            padding: 20px 25px;
+            border-bottom: none;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .card-header-custom::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 100px;
+            height: 100%;
+            background: rgba(255, 255, 255, 0.1);
+            transform: skewX(-30deg) translateX(50px);
+        }
+        
+        .card-header-custom i {
+            margin-right: 10px;
+            font-size: 1.2rem;
+        }
+        
+        .card-body-custom {
+            padding: 25px;
+        }
+        
+        /* Icon Box Styles */
+        .icon-box {
+            text-align: center;
+            padding: 30px 20px;
+            border-radius: 15px;
+            background-color: var(--card-bg);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            transition: all 0.3s ease;
+            height: 100%;
+            backdrop-filter: blur(10px);
+            position: relative;
+            overflow: hidden;
+            border: 1px solid var(--card-border);
+        }
+        
+        .icon-box::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 5px;
+            background: var(--gradient-4);
+            border-radius: 15px 15px 0 0;
+        }
+        
+        .icon-box:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+        }
+        
+        .icon-box .icon {
+            width: 80px;
+            height: 80px;
+            margin: 0 auto 20px;
+            background: var(--icon-gradient);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            color: white;
+            box-shadow: 0 10px 20px rgba(10, 36, 99, 0.3);
+            transition: all 0.3s ease;
+        }
+        
+        .icon-box:hover .icon {
+            background: var(--gradient-2);
+            box-shadow: 0 10px 20px rgba(255, 82, 0, 0.3);
+            transform: scale(1.1);
+        }
+        
+        .icon-box h5 {
+            font-weight: 600;
+            margin-bottom: 15px;
+            font-size: 1.2rem;
+            color: var(--heading-color);
+        }
+        
+        .icon-box p {
+            color: var(--paragraph-color);
+            margin-bottom: 0;
+        }
+        
+        /* Tabs Styles */
+        .nav-tabs {
+            border-bottom: none;
+            margin-bottom: 30px;
+            justify-content: center;
+        }
+        
+        .nav-tabs .nav-link {
+            color: var(--primary-color);
+            font-weight: 500;
+            border: none;
+            padding: 12px 25px;
+            margin: 0 5px;
+            border-radius: 50px;
+            transition: all 0.3s ease;
+            background-color: rgba(62, 146, 204, 0.1);
+        }
+        
+        .nav-tabs .nav-link:hover {
+            background-color: rgba(62, 146, 204, 0.2);
+            color: var(--primary-color);
+        }
+        
+        .nav-tabs .nav-link.active {
+            background: var(--gradient-1);
+            color: white;
+            box-shadow: 0 5px 15px rgba(10, 36, 99, 0.3);
+        }
+        
+        .nav-tabs .nav-link i {
+            margin-right: 8px;
+        }
+        
+        /* Read More/Less Styles */
+        .read-more-content {
+            max-height: 200px;
+            overflow: hidden;
+            transition: max-height 0.5s ease;
+        }
+        
+        .read-more-content.expanded {
+            max-height: 1000px;
+        }
+        
+        .read-more-btn {
+            color: var(--secondary-color);
+            cursor: pointer;
+            font-weight: 500;
+            margin-top: 10px;
+            display: inline-block;
+            transition: all 0.3s ease;
+        }
+        
+        .read-more-btn:hover {
+            color: var(--primary-color);
+            text-decoration: underline;
+        }
+        
+        /* Strapline Card Styles */
+        .strapline-card {
+            background: var(--card-bg);
+            border-radius: 15px;
+            padding: 30px;
+            margin-bottom: 25px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            backdrop-filter: blur(10px);
+            position: relative;
+            overflow: hidden;
+            border: 1px solid var(--card-border);
+        }
+        
+        .strapline-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 5px;
+            background: var(--gradient-2);
+            border-radius: 15px 15px 0 0;
+        }
+        
+        .strapline-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+        }
+        
+        .strapline-icon {
+            width: 70px;
+            height: 70px;
+            background: var(--gradient-1);
+            border-radius: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            color: white;
+            margin-right: 25px;
+            flex-shrink: 0;
+            transition: all 0.3s ease;
+        }
+        
+        .strapline-card:hover .strapline-icon {
+            background: var(--gradient-2);
+            transform: scale(1.1);
+        }
+        
+        .strapline-text {
+            font-size: 1.2rem;
+            font-weight: 500;
+            font-style: italic;
+            color: var(--heading-color);
+            text-align: center;
+            width: 100%;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+        
+        /* Target Audience Styles */
+        .audience-item {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 25px;
+            padding: 20px;
+            background-color: var(--card-bg);
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            transition: all 0.3s ease;
+            backdrop-filter: blur(10px);
+            position: relative;
+            overflow: hidden;
+            border: 1px solid var(--card-border);
+        }
+        
+        .audience-item::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 5px;
+            background: var(--gradient-4);
+            border-radius: 15px 15px 0 0;
+        }
+        
+        .audience-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+        }
+        
+        .audience-icon {
+            width: 60px;
+            height: 60px;
+            border-radius: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.8rem;
+            margin-right: 20px;
+            flex-shrink: 0;
+            transition: all 0.3s ease;
+        }
+        
+        .audience-icon.blue {
+            background: var(--gradient-1);
+            color: white;
+        }
+        
+        .audience-icon.orange {
+            background: var(--gradient-2);
+            color: white;
+        }
+        
+        .audience-icon.green {
+            background: linear-gradient(135deg, #2ecc71 0%, #27ae60 100%);
+            color: white;
+        }
+        
+        .audience-icon.purple {
+            background: linear-gradient(135deg, #9b59b6 0%, #8e44ad 100%);
+            color: white;
+        }
+        
+        .audience-icon.red {
+            background: linear-gradient(135deg, #e74c3c 0%, #c0392b 100%);
+            color: white;
+        }
+        
+        .audience-icon.teal {
+            background: linear-gradient(135deg, #1abc9c 0%, #16a085 100%);
+            color: white;
+        }
+        
+        .audience-item:hover .audience-icon {
+            transform: scale(1.1);
+        }
+        
+        .audience-content h5 {
+            font-weight: 600;
+            margin-bottom: 10px;
+            color: var(--heading-color);
+        }
+        
+        .audience-content p {
+            color: var(--paragraph-color);
+            margin-bottom: 0;
+        }
+        
+        /* USP Styles */
+        .usp-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+        }
+        
+        .usp-column {
+            flex: 1;
+            min-width: 45%;
+        }
+        
+        .usp-item {
+            background-color: var(--card-bg);
+            border-radius: 15px;
+            padding: 25px;
+            margin-bottom: 25px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            transition: all 0.3s ease;
+            backdrop-filter: blur(10px);
+            position: relative;
+            overflow: hidden;
+            border: 1px solid var(--card-border);
+        }
+        
+        .usp-item::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 5px;
+            background: var(--gradient-3);
+            border-radius: 15px 15px 0 0;
+        }
+        
+        .usp-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+        }
+        
+        .usp-item:last-child {
+            margin-bottom: 0;
+        }
+        
+        .usp-title {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+            font-weight: 600;
+            color: var(--heading-color);
+            font-size: 1.1rem;
+        }
+        
+        .usp-title i {
+            font-size: 1.5rem;
+            margin-right: 15px;
+            background: var(--gradient-1);
+            color: white;
+            width: 40px;
+            height: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            box-shadow: 0 5px 15px rgba(10, 36, 99, 0.3);
+            transition: all 0.3s ease;
+        }
+        
+        .usp-item:hover .usp-title i {
+            background: var(--gradient-2);
+            transform: scale(1.1);
+        }
+        
+        /* Speaker Styles */
+        .speaker-card {
+            text-align: center;
+            margin-bottom: 30px;
+            transition: all 0.3s ease;
+            background-color: var(--card-bg);
+            border-radius: 15px;
+            padding: 25px 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            backdrop-filter: blur(10px);
+            position: relative;
+            overflow: hidden;
+            border: 1px solid var(--card-border);
+        }
+        
+        .speaker-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 5px;
+            background: var(--gradient-4);
+            border-radius: 15px 15px 0 0;
+        }
+        
+        .speaker-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+        }
+        
+        .speaker-image {
+            width: 180px;
+            height: 180px;
+            margin: 0 auto 15px;
+            border-radius: 50%;
+            object-fit: cover;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+            border: 5px solid transparent;
+            background: linear-gradient(white, white) padding-box,
+                        var(--gradient-4) border-box;
+        }
+        
+        .speaker-card:hover .speaker-image {
+            transform: scale(1.05);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+        }
+        
+        .speaker-name {
+            font-weight: 600;
+            margin-bottom: 5px;
+            font-size: 1.1rem;
+            color: var(--heading-color);
+        }
+        
+        .speaker-title {
+            color: var(--subheading-color);
+            font-size: 0.9rem;
+        }
+        
+        /* Agenda Table Styles - ENHANCED FOR INTERACTIVITY */
+        .agenda-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 30px;
+            background-color: var(--card-bg);
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            backdrop-filter: blur(10px);
+            border: 1px solid var(--card-border);
+        }
+        
+        .agenda-table th {
+            background: var(--gradient-1);
+            color: white;
+            text-align: left;
+            padding: 15px 20px;
+            font-weight: 600;
+            font-size: 1rem;
+        }
+        
+        .agenda-table td {
+            padding: 15px 20px;
+            border-bottom: 1px solid var(--border-color);
+            vertical-align: top;
+            color: var(--text-color);
+        }
+        
+        .agenda-table tr:last-child td {
+            border-bottom: none;
+        }
+        
+        .agenda-table tr:nth-child(even) {
+            background-color: var(--table-row-even);
+        }
+        
+        .agenda-table tr:hover {
+            background-color: var(--table-row-hover);
+            transform: scale(1.01);
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+        
+        .agenda-time {
+            font-weight: 600;
+            color: var(--primary-color);
+            white-space: nowrap;
+            background: linear-gradient(135deg, rgba(62, 146, 204, 0.2) 0%, rgba(10, 36, 99, 0.2) 100%);
+            padding: 5px 10px;
+            border-radius: 20px;
+            display: inline-block;
+        }
+        
+        .agenda-icon {
+            font-size: 1.3rem;
+            color: var(--accent-color);
+            margin-right: 10px;
+            background: rgba(255, 82, 0, 0.1);
+            width: 40px;
+            height: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+        }
+        
+        .agenda-table ul {
+            margin-top: 10px;
+            padding-left: 20px;
+            color: var(--text-color);
+        }
+        
+        .agenda-table li {
+            margin-bottom: 5px;
+            color: var(--text-color);
+        }
+        
+        /* Enhanced Summit Outline Section */
+        .agenda-session-card {
+            background-color: var(--card-bg);
+            border-radius: 15px;
+            padding: 20px;
+            margin-bottom: 20px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            transition: all 0.3s ease;
+            border-left: 5px solid var(--secondary-color);
+            position: relative;
+            overflow: hidden;
+            cursor: pointer;
+        }
+        
+        .agenda-session-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+        
+        .agenda-session-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 50px;
+            height: 50px;
+            background: var(--gradient-1);
+            opacity: 0.1;
+            border-radius: 0 0 0 50px;
+        }
+        
+        .session-time {
+            font-weight: 700;
+            color: var(--primary-color);
+            font-size: 1.1rem;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+        }
+        
+        .session-time i {
+            margin-right: 10px;
+            background: var(--gradient-1);
+            color: white;
+            width: 30px;
+            height: 30px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            font-size: 0.9rem;
+        }
+        
+        .session-title {
+            font-weight: 600;
+            color: var(--heading-color);
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+        }
+        
+        .session-description {
+            color: var(--paragraph-color);
+            margin-bottom: 0;
+        }
+        
+        .session-type {
+            display: inline-block;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            margin-top: 10px;
+            color: white;
+        }
+        
+        .session-type.keynote {
+            background: var(--gradient-2);
+        }
+        
+        .session-type.panel {
+            background: var(--gradient-4);
+        }
+        
+        .session-type.dialogue {
+            background: var(--gradient-5);
+        }
+        
+        .session-type.networking {
+            background: var(--gradient-6);
+        }
+        
+        .session-type.roundtable {
+            background: var(--gradient-3);
+        }
+        
+        .session-type.spotlight {
+            background: var(--gradient-1);
+        }
+        
+        .session-type.pitch {
+            background: linear-gradient(135deg, #FF6B6B 0%, #FF8E53 100%);
+        }
+        
+        .agenda-day-header {
+            text-align: center;
+            margin-bottom: 30px;
+            padding: 15px;
+            background: var(--gradient-1);
+            color: white;
+            border-radius: 15px;
+            font-size: 1.3rem;
+            font-weight: 600;
+            box-shadow: 0 5px 15px rgba(10, 36, 99, 0.2);
+        }
+        
+        .agenda-filter {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 30px;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        
+        .filter-btn {
+            padding: 8px 16px;
+            border-radius: 20px;
+            background-color: rgba(62, 146, 204, 0.1);
+            color: var(--primary-color);
+            border: none;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+        
+        .filter-btn:hover, .filter-btn.active {
+            background: var(--gradient-1);
+            color: white;
+            transform: translateY(-2px);
+        }
+        
+        /* Session Detail Modal */
+        .session-modal {
+            display: none;
+            position: fixed;
+            z-index: 1000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.7);
+            backdrop-filter: blur(5px);
+            animation: fadeIn 0.3s ease;
+        }
+        
+        .session-modal-content {
+            background-color: var(--card-bg);
+            margin: 5% auto;
+            padding: 30px;
+            border-radius: 15px;
+            width: 80%;
+            max-width: 800px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+            position: relative;
+            animation: slideIn 0.3s ease;
+        }
+        
+        .session-modal-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+            padding-bottom: 15px;
+            border-bottom: 1px solid var(--border-color);
+        }
+        
+        .session-modal-title {
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: var(--heading-color);
+        }
+        
+        .session-modal-close {
+            font-size: 28px;
+            font-weight: bold;
+            color: var(--subheading-color);
+            cursor: pointer;
+            transition: color 0.3s ease;
+        }
+        
+        .session-modal-close:hover {
+            color: var(--accent-color);
+        }
+        
+        .session-modal-body {
+            color: var(--paragraph-color);
+            line-height: 1.6;
+        }
+        
+        .session-modal-time {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+            font-weight: 600;
+            color: var(--primary-color);
+        }
+        
+        .session-modal-time i {
+            margin-right: 10px;
+            background: var(--gradient-1);
+            color: white;
+            width: 30px;
+            height: 30px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+        }
+        
+        .session-modal-type {
+            display: inline-block;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            margin-bottom: 15px;
+            color: white;
+        }
+        
+        /* Footer Styles */
+        footer {
+            background: var(--footer-bg);
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 60px 0 20px;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        footer::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 5px;
+            background: var(--gradient-2);
+            border-radius: 2px;
+        }
+        
+        .footer-title {
+            font-size: 1.5rem;
+            font-weight: 600;
+            margin-bottom: 25px;
+            position: relative;
+            padding-bottom: 15px;
+            color: white;
+        }
+        
+        .footer-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 50px;
+            height: 3px;
+            background: var(--gradient-2);
+            border-radius: 2px;
+        }
+        
+        .footer-links {
+            list-style: none;
+            padding: 0;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+        }
+        
+        .footer-links li {
+            margin-bottom: 12px;
+        }
+        
+        .footer-links a {
+            color: rgba(255, 255, 255, 0.7);
+            text-decoration: none;
+            transition: all 0.3s ease;
+            display: inline-block;
+        }
+        
+        .footer-links a:hover {
+            color: white;
+            padding-left: 5px;
+        }
+        
+        .social-icons a {
+            display: inline-block;
+            width: 45px;
+            height: 45px;
+            background-color: rgba(255, 255, 255, 0.1);
+            color: white;
+            text-align: center;
+            line-height: 45px;
+            border-radius: 50%;
+            margin-right: 10px;
+            margin-bottom: 10px;
+            transition: all 0.3s ease;
+        }
+        
+        .social-icons a:hover {
+            background: var(--gradient-2);
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(255, 82, 0, 0.3);
+        }
+        
+        .copyright {
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            margin-top: 40px;
+            padding-top: 20px;
+            text-align: center;
+            color: rgba(255, 255, 255, 0.7);
+        }
+        
+        /* Animation */
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        @keyframes float {
+            0% {
+                transform: translateY(0px);
+            }
+            50% {
+                transform: translateY(-20px);
+            }
+            100% {
+                transform: translateY(0px);
+            }
+        }
+        
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+        
+        @keyframes slideIn {
+            from {
+                transform: translateY(-50px);
+                opacity: 0;
+            }
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+        
+        /* Responsive Styles */
+        @media (max-width: 992px) {
+            .hero-content h1 {
+                font-size: 3.5rem;
+            }
+            
+            .hero-content .lead {
+                font-size: 1.5rem;
+            }
+            
+            .section-title {
+                font-size: 2.2rem;
+            }
+            
+            .usp-container {
+                flex-direction: column;
+            }
+            
+            .usp-column {
+                min-width: 100%;
+                margin-bottom: 20px;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .hero-content h1 {
+                font-size: 2.8rem;
+            }
+            
+            .hero-content .lead {
+                font-size: 1.3rem;
+            }
+            
+            .section-title {
+                font-size: 2rem;
+            }
+            
+            .hero-details {
+                flex-direction: column;
+                gap: 15px;
+            }
+            
+            .nav-tabs .nav-link {
+                padding: 10px 15px;
+                margin-bottom: 10px;
+            }
+            
+            .agenda-table {
+                font-size: 0.9rem;
+            }
+            
+            .agenda-table th,
+            .agenda-table td {
+                padding: 10px 15px;
+            }
+            
+            .strapline-card {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .strapline-icon {
+                margin-right: 0;
+                margin-bottom: 15px;
+            }
+            
+            .footer-links {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        @media (max-width: 576px) {
+            .hero-content h1 {
+                font-size: 2.2rem;
+            }
+            
+            .hero-content .lead {
+                font-size: 1.1rem;
+            }
+            
+            .section-title {
+                font-size: 1.8rem;
+            }
+            
+            .hero-buttons .btn-hero {
+                display: block;
+                width: 100%;
+                margin-right: 0;
+                margin-bottom: 10px;
+            }
+            
+            .agenda-table {
+                display: block;
+                overflow-x: auto;
+                white-space: nowrap;
+            }
+            
+            .audience-item {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .audience-icon {
+                margin-right: 0;
+                margin-bottom: 15px;
+            }
+            
+            .speaker-image {
+                width: 150px;
+                height: 150px;
+            }
+            
+            .countdown-item {
+                min-width: 80px;
+                padding: 10px;
+            }
+            
+            .countdown-number {
+                font-size: 2rem;
+            }
+            
+            .strapline-text {
+                white-space: normal;
+                overflow: visible;
+                text-overflow: initial;
+            }
+            
+            .session-modal-content {
+                width: 95%;
+                margin: 10% auto;
+                padding: 20px;
+            }
+        }
+        
+        /* Custom rule for light background sections - Higher specificity */
+        body:not(.dark-mode) section.section.bg-light > .container > h2.section-title {
+            color: #000000 !important;
+        }
+        
+        body:not(.dark-mode) section.section.bg-light > .container > p.section-subtitle {
+            color: #000000 !important;
+        }
+        
+        /* Custom rule for dark mode - Make specific section titles black */
+        body.dark-mode #purpose .section-title,
+        body.dark-mode #strapline .section-title,
+        body.dark-mode #usp .section-title,
+        body.dark-mode #outline .section-title {
+            color: #000000 !important;
+        }
+        
+        body.dark-mode #purpose .section-subtitle,
+        body.dark-mode #strapline .section-subtitle,
+        body.dark-mode #usp .section-subtitle,
+        body.dark-mode #outline .section-subtitle {
+            color: #000000 !important;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html#home">
+                <i class="fas fa-chart-line"></i>Economic Growth<br/>Summit 2026
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html#purpose">Purpose</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html#pain-gains">Pain &amp; Gains</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html#audience">Audience</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html#usp">USPs</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html#outline">Outline</a>
+                    </li>
+                 <!--   <li class="nav-item">
+                        <a class="nav-link" href="#chief-patrons">Chief Patrons</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#karnataka-leaders">Karnataka Leaders</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#speakers">Proposed Speakers</a>
+                    </li> -->
+                    <li class="nav-item d-flex align-items-center">
+                        <div class="dark-mode-toggle" id="darkModeToggle">
+                            <div class="dark-mode-toggle-slider">
+                                <i class="fas fa-sun"></i>
+                            </div>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="floating-element"></div>
+        <div class="floating-element"></div>
+        <div class="floating-element"></div>
+        
+        <div class="container">
+            <div class="hero-content">
+                <h1>Economic Growth Summit 2026</h1>
+                <p class="lead">Innovate, Elevate, Dominate: Powering India's State GDP Toward a 40-Trillion-Dollar Future by 2040</p>
+                
+                <!-- Countdown Timer -->
+                <div class="countdown-timer">
+                    <div class="countdown-item">
+                        <span class="countdown-number" id="days">00</span>
+                        <span class="countdown-label">Days</span>
+                    </div>
+                    <div class="countdown-item">
+                        <span class="countdown-number" id="hours">00</span>
+                        <span class="countdown-label">Hours</span>
+                    </div>
+                    <div class="countdown-item">
+                        <span class="countdown-number" id="minutes">00</span>
+                        <span class="countdown-label">Minutes</span>
+                    </div>
+                    <div class="countdown-item">
+                        <span class="countdown-number" id="seconds">00</span>
+                        <span class="countdown-label">Seconds</span>
+                    </div>
+                </div>
+                
+                <div class="hero-details">
+                    <div class="hero-detail-item">
+                        <i class="fas fa-calendar-alt"></i>
+                        <div>
+                            <strong style="font-size:18px;">Dates: 29<sup>th</sup> & 30<sup>th</sup> November 2026</strong>
+                        </div>
+                    </div>
+                    
+                    <!-- Venue button with tooltip - No changes to existing structure -->
+                    <div class="hero-detail-item venue-tooltip">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <strong style="font-size:18px;">Venue: Gandhi Krishi Vignan Kendra (GKVK) Campus, Bellary Road, Bangalore.</strong>
+                        </div>
+                        <span class="tooltiptext">To Be Confirmed</span>
+                    </div>
+                    
+                    <div class="hero-detail-item">
+                        <i class="fas fa-users"></i>
+                        <div>
+                            <strong style="font-size:18px;">Audience: 1000 People per day </strong>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="hero-buttons">
+                    <a href="index.html#purpose" class="btn btn-primary-custom btn-hero">
+                        <i class="fas fa-info-circle"></i>Learn More
+                    </a>
+                    <a href="https://docs.google.com/forms/d/e/1FAIpQLScI36uXHj4IkM2gO1jYDmCecRH4Uo-DYdomVzAfPx3J0GKxHQ/viewform?usp=sharing&ouid=113130542690000505027" class="btn btn-outline-custom btn-hero" target="_blank" 
+   rel="noopener noreferrer">
+                        <i class="fas fa-ticket-alt"></i>Register Now
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Purpose Section -->
+    <section id="purpose" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">Purpose of EGS 2026</h2>
+            <p class="section-subtitle">Driving India's economic transformation through innovation and collaboration</p>
+            
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="custom-card">
+                        <div class="card-body-custom">
+                            <div class="read-more-content" id="purpose-content">
+                                <p>Economic Growth Summit 2026 will address India's critical economic challenges and leverage its untapped potential to become a global leader in the 21st century. The summit aims to bring together key stakeholders from various sectors—government, industry, technology, agriculture, and MSMEs—to foster dialogue, innovation, and collaboration that will accelerate sustainable, inclusive growth.</p>
+                                
+                                <p>The Vision Karnataka Foundation (VKF), which is at the forefront of this effort, has long been a champion of community-driven economic models in Karnataka. VKF has spearheaded initiatives such as livelihood clusters, empowering MSMEs, and promoting agrarian innovation through its Agri-Business Corridor. With over 1.2 million youth engaged across 28,000 villages, VKF is dedicated to building self-sustaining economies rooted in local resources and entrepreneurial spirit, providing a template for scalable economic development.</p>
+                                
+                                <p>This event is essential for unlocking India's path to a trillion-dollar economy by 2032 through the promotion of disruptive innovations, youth empowerment, and community-based economic models. It is a response to pressing issues such as the surplus of unemployable youth, limited scalability of MSMEs, and the urgent need for sustainable practices in industries.</p>
+                                
+                                <p>By showcasing actionable solutions to these challenges, we seek to inspire both private and public sectors to adopt cutting-edge technologies, foster entrepreneurial mindsets, and enhance livelihood opportunities at the grassroots level. Moreover, the summit emphasises the need for strategic collaboration between the public sector and private industries to drive economic resilience.</p>
+                                
+                                <p>We are focusing on creating livelihood clusters, promoting women-led ventures, and advancing the circular economy, which will not only sustain but also enhance productivity and profitability in the long term. By encouraging investments in AI, blockchain, and quantum computing, we are also positioning India as a leader in global innovation.</p>
+                                
+                                <p>Ultimately, the Economic Growth Summit 2026 is about transforming vision into action. It offers a platform for impactful discussions and strategic partnerships, driving policies and investments that will fuel India's long-term economic success.</p>
+                            </div>
+                            <span class="read-more-btn" onclick="toggleReadMore('purpose-content', this)">
+                                <i class="fas fa-chevron-down me-1"></i>Read More
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pain & Gains Section -->
+    <section id="pain-gains" class="section">
+        <div class="container">
+            <h2 class="section-title">EGS Aims to Address</h2>
+            <p class="section-subtitle">Tackling challenges and unlocking opportunities for India's economic growth</p>
+            
+            <div class="row mb-4">
+                <div class="col-lg-12">
+                    <div class="custom-card">
+                        <div class="card-body-custom">
+                            <p class="lead">The Economic Growth Summit 2026 is strategically designed to address the pain points and unlock the gains of our target markets, focusing on India's rapid transformation into a global economic leader.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <ul class="nav nav-tabs" id="painGainsTab" role="tablist">
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link active" id="pain-tab" data-bs-toggle="tab" data-bs-target="#pain" type="button" role="tab">
+                        <i class="fas fa-exclamation-triangle"></i>Pain Points
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="gains-tab" data-bs-toggle="tab" data-bs-target="#gains" type="button" role="tab">
+                        <i class="fas fa-chart-line"></i>Gains
+                    </button>
+                </li>
+            </ul>
+            
+            <div class="tab-content" id="painGainsTabContent">
+                <div class="tab-pane fade show active" id="pain" role="tabpanel">
+                    <div class="row">
+                        <div class="col-md-6 mb-4">
+                            <div class="icon-box">
+                                <div class="icon">
+                                    <i class="fas fa-industry"></i>
+                                </div>
+                                <h5>Limited Scalability for MSMEs</h5>
+                                <p>Micro, small, and medium enterprises (MSMEs), the backbone of India's economy, struggle with limited access to capital, technology, and markets. These challenges stifle their potential to scale and contribute meaningfully to the broader economy.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mb-4">
+                            <div class="icon-box">
+                                <div class="icon">
+                                    <i class="fas fa-leaf"></i>
+                                </div>
+                                <h5>Pressure to Adopt Sustainability</h5>
+                                <p>While industries recognize the importance of sustainability, many find it complex and costly to implement. The shift to circular economy models, waste reduction, and resource efficiency is crucial for long-term survival.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mb-4">
+                            <div class="icon-box">
+                                <div class="icon">
+                                    <i class="fas fa-graduation-cap"></i>
+                                </div>
+                                <h5>Skills Gap and Workforce Readiness</h5>
+                                <p>India's rapid economic growth is hindered by a significant skills gap in the workforce. Industries are struggling to find workers with the right skills to operate in a tech-driven, knowledge-based economy.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mb-4">
+                            <div class="icon-box">
+                                <div class="icon">
+                                    <i class="fas fa-venus"></i>
+                                </div>
+                                <h5>Gender Inequality in Businesses</h5>
+                                <p>Despite progress, women-led businesses continue to face challenges in accessing resources, funding, and market opportunities. This limits their contribution to India's economic potential.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="tab-pane fade" id="gains" role="tabpanel">
+                    <div class="row">
+                        <div class="col-md-6 mb-4">
+                            <div class="icon-box">
+                                <div class="icon">
+                                    <i class="fas fa-rocket"></i>
+                                </div>
+                                <h5>Leveraging Innovation for Global Competitiveness</h5>
+                                <p>With a focus on disruptive technologies like AI, quantum computing, and blockchain, the summit helps industries and MSMEs leverage innovation to drive growth and compete globally.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mb-4">
+                            <div class="icon-box">
+                                <div class="icon">
+                                    <i class="fas fa-users"></i>
+                                </div>
+                                <h5>Youth and Women Empowerment for Economic Resilience</h5>
+                                <p>Empowering India's youth through skilling and vocational training, alongside promoting women entrepreneurs, is a cornerstone of the summit, fueling productivity and creativity.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mb-4">
+                            <div class="icon-box">
+                                <div class="icon">
+                                    <i class="fas fa-sync-alt"></i>
+                                </div>
+                                <h5>Circular Economy as a Profit Driver</h5>
+                                <p>The summit provides a platform to showcase how circular economy practices—focused on waste reduction, resource efficiency, and regenerative models—are not only environmentally necessary but can drive significant financial gains.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mb-4">
+                            <div class="icon-box">
+                                <div class="icon">
+                                    <i class="fas fa-handshake"></i>
+                                </div>
+                                <h5>Public-Private Synergy for Scalable Solutions</h5>
+                                <p>By emphasizing the convergence of policy support and private-sector innovation, the summit showcases how aligning these sectors can unlock large-scale economic benefits.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="row mt-4">
+                <div class="col-lg-12">
+                    <div class="custom-card">
+                        <div class="card-body-custom">
+                            <p class="lead">In essence, the Economic Growth Summit 2026 is a pivotal event for businesses, policymakers, and innovators looking to navigate the complexities of today's economic landscape while unlocking the vast potential that lies in innovation, sustainability, and inclusive growth.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Strapline Section -->
+    <section id="strapline" class="section bg-light">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="strapline-card">
+                        <div class="strapline-icon">
+                            <i class="fas fa-quote-left"></i>
+                        </div>
+                        <div class="strapline-text">
+                            "Where Innovation Meets Opportunity: Transforming Tomorrow Today"
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Target Audience Section -->
+    <section id="audience" class="section">
+        <div class="container">
+            <h2 class="section-title">ESG 2026 Focuses on Following Target Audience</h2>
+            <p class="section-subtitle">Bringing together diverse stakeholders for collaborative economic growth</p>
+            
+            <div class="row">
+                <div class="col-lg-6 mb-4">
+                    <div class="audience-item">
+                        <div class="audience-icon blue">
+                            <i class="fas fa-briefcase"></i>
+                        </div>
+                        <div class="audience-content">
+                            <h5>Corporate Executives & C-Suite Leaders</h5>
+                            <p>Professionals from large organizations looking to integrate sustainability, digital transformation, and innovative strategies into their business models.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 mb-4">
+                    <div class="audience-item">
+                        <div class="audience-icon green">
+                            <i class="fas fa-seedling"></i>
+                        </div>
+                        <div class="audience-content">
+                            <h5>Agri-Tech Innovators & Agribusiness Leaders</h5>
+                            <p>Individuals working in agriculture seeking to leverage technology and sustainable practices to increase productivity and profitability in agri-business.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 mb-4">
+                    <div class="audience-item">
+                        <div class="audience-icon orange">
+                            <i class="fas fa-microchip"></i>
+                        </div>
+                        <div class="audience-content">
+                            <h5>Tech Innovators & AI Specialists</h5>
+                            <p>Professionals focused on cutting-edge technologies like AI, blockchain, and quantum computing that are set to revolutionize industries and create new economic opportunities.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 mb-4">
+                    <div class="audience-item">
+                        <div class="audience-icon purple">
+                            <i class="fas fa-truck"></i>
+                        </div>
+                        <div class="audience-content">
+                            <h5>Supply Chain & Manufacturing Professionals</h5>
+                            <p>Experts interested in sustainable supply chains, manufacturing innovation, and transitioning toward circular economy models.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 mb-4">
+                    <div class="audience-item">
+                        <div class="audience-icon red">
+                            <i class="fas fa-building"></i>
+                        </div>
+                        <div class="audience-content">
+                            <h5>Real Estate & Urban Development Leaders</h5>
+                            <p>Stakeholders in urban development, real estate, and land innovation seeking insights into new approaches to maximize land use, sustainability, and urban resilience.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 mb-4">
+                    <div class="audience-item">
+                        <div class="audience-icon teal">
+                            <i class="fas fa-university"></i>
+                        </div>
+                        <div class="audience-content">
+                            <h5>Educational Institutions & Training Providers</h5>
+                            <p>Universities, training centers, and institutions involved in skilling, vocational education, and STEM initiatives to prepare India's youth for the modern workforce.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 mb-4">
+                    <div class="audience-item">
+                        <div class="audience-icon blue">
+                            <i class="fas fa-heart"></i>
+                        </div>
+                        <div class="audience-content">
+                            <h5>CSR Heads & Sustainability Managers</h5>
+                            <p>Corporate Social Responsibility and sustainability professionals focused on aligning business strategies with environmental and social impact goals.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 mb-4">
+                    <div class="audience-item">
+                        <div class="audience-icon green">
+                            <i class="fas fa-coins"></i>
+                        </div>
+                        <div class="audience-content">
+                            <h5>Digital Economy & Fintech Leaders</h5>
+                            <p>Fintech innovators and digital economy professionals exploring new opportunities in blockchain, digital currencies, and decentralized finance (DeFi) for economic resilience and financial inclusion.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 mb-4">
+                    <div class="audience-item">
+                        <div class="audience-icon orange">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <div class="audience-content">
+                            <h5>Community Leaders & Social Entrepreneurs</h5>
+                            <p>Leaders dedicated to community-based initiatives, livelihood clusters, and social entrepreneurship looking to scale impact through public-private partnerships.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 mb-4">
+                    <div class="audience-item">
+                        <div class="audience-icon purple">
+                            <i class="fas fa-globe"></i>
+                        </div>
+                        <div class="audience-content">
+                            <h5>Global Development Agencies & Multilateral Institutions</h5>
+                            <p>Representatives from international organizations seeking collaboration opportunities to drive sustainable development and economic resilience in India.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 mb-4">
+                    <div class="audience-item">
+                        <div class="audience-icon red">
+                            <i class="fas fa-landmark"></i>
+                        </div>
+                        <div class="audience-content">
+                            <h5>Public Sector & Local Government Leaders</h5>
+                            <p>Officials from regional and local governments interested in economic policies, urban development strategies, and public-private partnerships to boost regional economies.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- USPs Section -->
+    <section id="usp" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title"> EGS 2026 Unique Selling Points (USPs)</h2>
+            <p class="section-subtitle">What makes the Economic Growth Summit 2026 unique and valuable</p>
+            
+            <div class="usp-container">
+                <div class="usp-column">
+                    <div class="usp-item">
+                        <div class="usp-title">
+                            <i class="fas fa-users"></i>
+                            Community-Led Livelihood Clusters
+                        </div>
+                        <p>VKF's success in creating livelihood clusters across Karnataka serves as a proven model for community-based economic empowerment. The summit will showcase these models, emphasizing how bottom-up innovation can drive exponential growth across India.</p>
+                    </div>
+                    
+                    <div class="usp-item">
+                        <div class="usp-title">
+                            <i class="fas fa-lightbulb"></i>
+                            Focus on Innovation for Economic Resilience
+                        </div>
+                        <p>The summit places a spotlight on disruptive technologies such as AI, blockchain, and quantum computing, which can help India compete globally. By leveraging VKF's expertise, this event will help MSMEs harness new technologies to scale operations.</p>
+                    </div>
+                    
+                    <div class="usp-item">
+                        <div class="usp-title">
+                            <i class="fas fa-leaf"></i>
+                            Sustainability as a Profit Driver
+                        </div>
+                        <p>VKF's commitment to sustainable development will be a core theme of the summit. The event will demonstrate how integrating sustainability into business models can not only preserve the environment but also enhance profitability.</p>
+                    </div>
+                    
+                    <div class="usp-item">
+                        <div class="usp-title">
+                            <i class="fas fa-user-friends"></i>
+                            Empowering Youth and Women-Led Ventures
+                        </div>
+                        <p>VKF has been a champion of youth and women entrepreneurship through programs that engage 1.2 million youth in rural startups. The summit will build on this by providing a platform for discussing how India's youth can be the catalyst for innovation.</p>
+                    </div>
+                    
+                    <div class="usp-item">
+                        <div class="usp-title">
+                            <i class="fas fa-handshake"></i>
+                            Public-Private Synergy for Scalable Solutions
+                        </div>
+                        <p>By aligning public policy frameworks with private-sector innovation, the summit encourages collaborative solutions to India's most pressing challenges. VKF's work in establishing partnerships serves as a guiding example.</p>
+                    </div>
+                </div>
+                
+                <div class="usp-column">
+                    <div class="usp-item">
+                        <div class="usp-title">
+                            <i class="fas fa-map-marked-alt"></i>
+                            Transforming Local Economies through GIs
+                        </div>
+                        <p>VKF has been instrumental in leveraging Geographical Indications (GIs) to create unique market opportunities for regional products. The summit will explore how GI-tagged products can be part of global value chains, turning local specialties into global exports.</p>
+                    </div>
+                    
+                    <div class="usp-item">
+                        <div class="usp-title">
+                            <i class="fas fa-tractor"></i>
+                            Boosting Agri-Tech and Sustainable Farming
+                        </div>
+                        <p>VKF has a long-standing commitment to agriculture-driven growth through initiatives like the VKF Agri-Business Corridor. The summit will highlight the role of agri-tech innovations in boosting productivity and sustainability in the agricultural sector.</p>
+                    </div>
+                    
+                    <div class="usp-item">
+                        <div class="usp-title">
+                            <i class="fas fa-tools"></i>
+                            Enhancing Livelihood Through Skill Development
+                        </div>
+                        <p>A key focus for VKF has been on skill development to bridge the gap between education and employment. By aligning vocational training with industry needs, VKF has helped rural communities build entrepreneurial skills for economic growth.</p>
+                    </div>
+                    
+                    <div class="usp-item">
+                        <div class="usp-title">
+                            <i class="fas fa-project-diagram"></i>
+                            Cross-Sector Collaboration for Social Innovation
+                        </div>
+                        <p>VKF has demonstrated the power of cross-sector partnerships in driving social innovation. The summit will provide a platform for multi-stakeholder collaborations between government bodies, corporate leaders, and social entrepreneurs.</p>
+                    </div>
+                    
+                    <div class="usp-item">
+                        <div class="usp-title">
+                            <i class="fas fa-trophy"></i>
+                            Showcasing Regional Success Stories
+                        </div>
+                        <p>VKF's success with projects like the SFURTI Clusters, which have impacted over 228,000 rural entrepreneurs, will serve as a case study. The event will demonstrate how these models can be scaled up across India for inclusive development.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Long Description Section -->
+    <section id="description" class="section">
+        <div class="container">
+            <h2 class="section-title">EGS 2026 Overview</h2>
+            <p class="section-subtitle">A comprehensive overview of the Economic Growth Summit 2026</p>
+            
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="custom-card">
+                        <div class="card-body-custom">
+                            <div class="read-more-content" id="description-content">
+                                <p>The Economic Growth Summit 2026, organized by the Vision Karnataka Foundation (VKF), is a dynamic platform that will bring together thought leaders, policymakers, industry experts, and innovators to address India's economic challenges and unlock its vast growth potential. With India on the path to becoming a trillion-dollar economy by 2032, the summit will highlight key strategies to foster sustainable, inclusive development across sectors such as agriculture, technology, MSMEs, and urban innovation.</p>
+                                
+                                <p>Building on VKF's grassroots success in Karnataka, the event will showcase how community-driven livelihood clusters, powered by innovation and sustainability, can scale nationally and globally, transforming local economies and contributing to India's economic resilience.</p>
+                                
+                                <p>At the heart of the summit is the commitment to addressing critical issues such as youth unemployment, the skills gap, and the sustainability imperative. Sessions will explore how disruptive technologies like AI, blockchain, and quantum computing can transform industries and improve the competitiveness of MSMEs, while also creating pathways for India's youth and women entrepreneurs to thrive.</p>
+                                
+                                <p>The summit will also emphasize the importance of public-private partnerships in scaling these solutions, drawing on VKF's extensive experience in creating livelihood clusters that integrate local resources and expertise to generate sustainable, high-impact outcomes.</p>
+                                
+                                <p>The event will serve as a catalyst for cross-sector collaboration, showcasing VKF's unique approach to economic empowerment and innovation. With a focus on circular economy practices, agri-tech solutions, and entrepreneurial growth, the summit will provide actionable insights and scalable models for regional and national development.</p>
+                                
+                                <p>By connecting local efforts with global trends, the Economic Growth Summit 2026 aims to inspire a new wave of economic transformation, driving India's rise as a global economic powerhouse.</p>
+                            </div>
+                            <span class="read-more-btn" onclick="toggleReadMore('description-content', this)">
+                                <i class="fas fa-chevron-down me-1"></i>Read More
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Summit Outline Section - ENHANCED FOR INTERACTIVITY -->
+    <section id="outline" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">Summit Outline</h2>
+            <p class="section-subtitle">A detailed agenda for the three-day transformative event</p>
+            
+            <!-- Interactive Filter Buttons -->
+            <div class="agenda-filter">
+                <button class="filter-btn active" data-filter="all">All Sessions</button>
+                <button class="filter-btn" data-filter="keynote">Keynotes</button>
+                <button class="filter-btn" data-filter="panel">Panels</button>
+                <button class="filter-btn" data-filter="dialogue">Dialogues</button>
+                <button class="filter-btn" data-filter="roundtable">Roundtables</button>
+                <button class="filter-btn" data-filter="networking">Networking</button>
+                <button class="filter-btn" data-filter="spotlight">Spotlights</button>
+                <button class="filter-btn" data-filter="pitch">Pitch Sessions</button>
+            </div>
+            
+            <ul class="nav nav-tabs" id="outlineTab" role="tablist">
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link active" id="day1-tab" data-bs-toggle="tab" data-bs-target="#day1" type="button" role="tab">
+                        <i class="fas fa-calendar-day"></i>Day 1 - Leadership, Capital & Competitiveness
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="day2-tab" data-bs-toggle="tab" data-bs-target="#day2" type="button" role="tab">
+                        <i class="fas fa-calendar-day"></i>Day 2 - Sectors, Corridors & Procurement
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="day3-tab" data-bs-toggle="tab" data-bs-target="#day3" type="button" role="tab">
+                        <i class="fas fa-calendar-day"></i>Day 3 - Startup Bharat Expo & Pitch Arena
+                    </button>
+                </li>
+            </ul>
+            
+            <div class="tab-content" id="outlineTabContent">
+                <div class="tab-pane fade show active" id="day1" role="tabpanel">
+                    <div class="agenda-day-header">
+                        <i class="fas fa-calendar-day me-2"></i>DAY 1 — Leadership, Capital & Competitiveness (Wed, 29 Jan)
+                    </div>
+                    
+                    <div class="agenda-sessions-container">
+                        <div class="agenda-session-card" data-type="networking" data-title="Registration, networking & coffee" data-time="08:30–09:45" data-description="Join us for registration and networking opportunities while enjoying coffee and light refreshments.">
+                            <div class="session-time">
+                                <i class="fas fa-clock"></i>08:30–09:45
+                            </div>
+                            <div class="session-title">Registration, networking & coffee</div>
+                            <div class="session-description">
+                                Join us for registration and networking opportunities while enjoying coffee and light refreshments.
+                            </div>
+                            <span class="session-type networking">Networking</span>
+                        </div>
+                        
+                        <div class="agenda-session-card" data-type="keynote" data-title="Lamp Lighting & Invocation" data-time="09:45–10:00" data-description="Traditional lamp lighting ceremony and invocation to mark the beginning of the summit.">
+                            <div class="session-time">
+                                <i class="fas fa-clock"></i>09:45–10:00
+                            </div>
+                            <div class="session-title">Lamp Lighting & Invocation</div>
+                            <div class="session-description">
+                                Traditional lamp lighting ceremony and invocation to mark the beginning of the summit.
+                            </div>
+                            <span class="session-type keynote">Keynote</span>
+                        </div>
+                        
+                        <div class="agenda-session-card" data-type="keynote" data-title="Welcome & Summit" data-time="10:00–10:15" data-description="Welcome address by the organizers and introduction to the summit's objectives.">
+                            <div class="session-time">
+                                <i class="fas fa-clock"></i>10:00–10:15
+                            </div>
+                            <div class="session-title">Welcome & Summit</div>
+                            <div class="session-description">
+                                Welcome address by the organizers and introduction to the summit's objectives.
+                            </div>
+                            <span class="session-type keynote">Keynote</span>
+                        </div>
+                        
+                        <div class="agenda-session-card" data-type="keynote" data-title="Opening Keynote — Growth in a Volatile World" data-time="10:15–10:45" data-description="Insightful keynote address on navigating economic growth in today's volatile global landscape.">
+                            <div class="session-time">
+                                <i class="fas fa-clock"></i>10:15–10:45
+                            </div>
+                            <div class="session-title">Opening Keynote — Growth in a Volatile World</div>
+                            <div class="session-description">
+                                Insightful keynote address on navigating economic growth in today's volatile global landscape.
+                            </div>
+                            <span class="session-type keynote">Keynote</span>
+                        </div>
+                        
+                        <div class="agenda-session-card" data-type="dialogue" data-title="Leaders' Dialogue — Karnataka Advantage" data-time="10:50–11:30" data-description="Engaging dialogue with leaders discussing Karnataka's unique advantages in economic growth.">
+                            <div class="session-time">
+                                <i class="fas fa-clock"></i>10:50–11:30
+                            </div>
+                            <div class="session-title">Leaders' Dialogue — Karnataka Advantage</div>
+                            <div class="session-description">
+                                Engaging dialogue with leaders discussing Karnataka's unique advantages in economic growth.
+                            </div>
+                            <span class="session-type dialogue">Dialogue</span>
+                        </div>
+                        
+                        <div class="agenda-session-card" data-type="panel" data-title="CEO Panel — Compete Under Tariff Pressure" data-time="11:35–12:15" data-description="Panel discussion with CEOs on strategies to compete effectively under tariff pressure.">
+                            <div class="session-time">
+                                <i class="fas fa-clock"></i>11:35–12:15
+                            </div>
+                            <div class="session-title">CEO Panel — Compete Under Tariff Pressure</div>
+                            <div class="session-description">
+                                Panel discussion with CEOs on strategies to compete effectively under tariff pressure.
+                            </div>
+                            <span class="session-type panel">Panel</span>
+                        </div>
+                        
+                        <div class="agenda-session-card" data-type="dialogue" data-title="Fireside Chat — Finance that Works for MSMEs" data-time="12:15–12:35" data-description="Informal discussion on financial solutions tailored for MSMEs.">
+                            <div class="session-time">
+                                <i class="fas fa-clock"></i>12:15–12:35
+                            </div>
+                            <div class="session-title">Fireside Chat — Finance that Works for MSMEs</div>
+                            <div class="session-description">
+                                Informal discussion on financial solutions tailored for MSMEs.
+                            </div>
+                            <span class="session-type dialogue">Dialogue</span>
+                        </div>
+                        
+                        <div class="agenda-session-card" data-type="networking" data-title="Networking Lunch" data-time="12:35–13:35" data-description="Enjoy lunch while networking with fellow attendees and speakers.">
+                            <div class="session-time">
+                                <i class="fas fa-clock"></i>12:35–13:35
+                            </div>
+                            <div class="session-title">Networking Lunch</div>
+                            <div class="session-description">
+                                Enjoy lunch while networking with fellow attendees and speakers.
+                            </div>
+                            <span class="session-type networking">Networking</span>
+                        </div>
+                        
+                        <div class="agenda-session-card" data-type="roundtable" data-title="Parallel Roundtables / Panels" data-time="13:35–15:00" data-description="Concurrent sessions covering various topics: MSME Scale-Up & Export Diversification, Skills to Employment 2.0, Clean Mobility & EV Supply Chains, Women's Enterprise & Credit">
+                            <div class="session-time">
+                                <i class="fas fa-clock"></i>13:35–15:00
+                            </div>
+                            <div class="session-title">Parallel Roundtables / Panels</div>
+                            <div class="session-description">
+                                Concurrent sessions covering various topics:
+                                <ul>
+                                    <li>MSME Scale-Up & Export Diversification</li>
+                                    <li>Skills to Employment 2.0</li>
+                                    <li>Clean Mobility & EV Supply Chains</li>
+                                    <li>Women's Enterprise & Credit</li>
+                                </ul>
+                            </div>
+                            <span class="session-type roundtable">Roundtable</span>
+                        </div>
+                        
+                        <div class="agenda-session-card" data-type="dialogue" data-title="Deal Rooms, B2G Clinics, Media Studio" data-time="13:45–17:30 (in parallel)" data-description="Parallel activities including deal rooms, business-to-government clinics, and media interviews.">
+                            <div class="session-time">
+                                <i class="fas fa-clock"></i>13:45–17:30 (in parallel)
+                            </div>
+                            <div class="session-title">Deal Rooms, B2G Clinics, Media Studio</div>
+                            <div class="session-description">
+                                Parallel activities including deal rooms, business-to-government clinics, and media interviews.
+                            </div>
+                            <span class="session-type dialogue">Dialogue</span>
+                        </div>
+                        
+                        <div class="agenda-session-card" data-type="panel" data-title="Policy Session — GST 2.0 impact on Economic growth" data-time="15:10–15:50" data-description="Panel discussion on the impact of GST 2.0 on economic growth.">
+                            <div class="session-time">
+                                <i class="fas fa-clock"></i>15:10–15:50
+                            </div>
+                            <div class="session-title">Policy Session — GST 2.0 impact on Economic growth</div>
+                            <div class="session-description">
+                                Panel discussion on the impact of GST 2.0 on economic growth.
+                            </div>
+                            <span class="session-type panel">Panel</span>
+                        </div>
+                        
+                        <div class="agenda-session-card" data-type="panel" data-title="Panel — Digital Trade & Data Flows" data-time="15:55–16:35" data-description="Expert panel discussing digital trade and data flows in the modern economy.">
+                            <div class="session-time">
+                                <i class="fas fa-clock"></i>15:55–16:35
+                            </div>
+                            <div class="session-title">Panel — Digital Trade & Data Flows</div>
+                            <div class="session-description">
+                                Expert panel discussing digital trade and data flows in the modern economy.
+                            </div>
+                            <span class="session-type panel">Panel</span>
+                        </div>
+                        
+                        <div class="agenda-session-card" data-type="spotlight" data-title="Spotlight — Agri-Business Corridors" data-time="16:40–17:10" data-description="Spotlight session on the development and impact of Agri-Business Corridors.">
+                            <div class="session-time">
+                                <i class="fas fa-clock"></i>16:40–17:10
+                            </div>
+                            <div class="session-title">Spotlight — Agri-Business Corridors</div>
+                            <div class="session-description">
+                                Spotlight session on the development and impact of Agri-Business Corridors.
+                            </div>
+                            <span class="session-type spotlight">Spotlight</span>
+                        </div>
+                        
+                        <div class="agenda-session-card" data-type="networking" data-title="Cultural evening / networking dinner" data-time="17:15 onwards" data-description="Enjoy cultural performances and networking dinner to conclude the first day.">
+                            <div class="session-time">
+                                <i class="fas fa-clock"></i>17:15 onwards
+                            </div>
+                            <div class="session-title">Cultural evening / networking dinner</div>
+                            <div class="session-description">
+                                Enjoy cultural performances and networking dinner to conclude the first day.
+                            </div>
+                            <span class="session-type networking">Networking</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="tab-pane fade" id="day2" role="tabpanel">
+                    <div class="agenda-day-header">
+                        <i class="fas fa-calendar-day me-2"></i>DAY 2 — Sectors, Corridors & Procurement (Thu, 30 Jan)
+                    </div>
+                    
+                    <div class="agenda-sessions-container">
+                        <div class="agenda-session-card" data-type="keynote" data-title="Recap & Day-1 Outcomes" data-time="09:15–09:35" data-description="Recap of the first day's proceedings and outcomes achieved.">
+                            <div class="session-time">
+                                <i class="fas fa-clock"></i>09:15–09:35
+                            </div>
+                            <div class="session-title">Recap & Day-1 Outcomes</div>
+                            <div class="session-description">
+                                Recap of the first day's proceedings and outcomes achieved.
+                            </div>
+                            <span class="session-type keynote">Keynote</span>
+                        </div>
+                        
+                        <div class="agenda-session-card" data-type="keynote" data-title="Keynote — Public–Private Missions for Resilience" data-time="09:35–10:00" data-description="Keynote address on the importance of public-private missions for economic resilience.">
+                            <div class="session-time">
+                                <i class="fas fa-clock"></i>09:35–10:00
+                            </div>
+                            <div class="session-title">Keynote — Public–Private Missions for Resilience</div>
+                            <div class="session-description">
+                                Keynote address on the importance of public-private missions for economic resilience.
+                            </div>
+                            <span class="session-type keynote">Keynote</span>
+                        </div>
+                        
+                        <div class="agenda-session-card" data-type="dialogue" data-title="Sector Strategy Dialogues" data-time="10:05–11:30" data-description="Concurrent dialogues on various sectors: AgriTech & Food Processing, HealthTech & Med-Devices, Greentech & Energy, Urban Infra & Water">
+                            <div class="session-time">
+                                <i class="fas fa-clock"></i>10:05–11:30
+                            </div>
+                            <div class="session-title">Sector Strategy Dialogues</div>
+                            <div class="session-description">
+                                Concurrent dialogues on various sectors:
+                                <ul>
+                                    <li>AgriTech & Food Processing</li>
+                                    <li>HealthTech & Med-Devices</li>
+                                    <li>Greentech & Energy</li>
+                                    <li>Urban Infra & Water</li>
+                                </ul>
+                            </div>
+                            <span class="session-type dialogue">Dialogue</span>
+                        </div>
+                        
+                        <div class="agenda-session-card" data-type="panel" data-title="Case Clinics — Value Chains that Win Despite Shocks" data-time="11:35–12:15" data-description="Panel discussion on resilient value chains that can withstand economic shocks.">
+                            <div class="session-time">
+                                <i class="fas fa-clock"></i>11:35–12:15
+                            </div>
+                            <div class="session-title">Case Clinics — Value Chains that Win Despite Shocks</div>
+                            <div class="session-description">
+                                Panel discussion on resilient value chains that can withstand economic shocks.
+                            </div>
+                            <span class="session-type panel">Panel</span>
+                        </div>
+                        
+                        <div class="agenda-session-card" data-type="dialogue" data-title="Policy Huddle (issue→resolution)" data-time="12:15–12:45" data-description="Interactive session to address policy issues and find resolutions.">
+                            <div class="session-time">
+                                <i class="fas fa-clock"></i>12:15–12:45
+                            </div>
+                            <div class="session-title">Policy Huddle (issue→resolution)</div>
+                            <div class="session-description">
+                                Interactive session to address policy issues and find resolutions.
+                            </div>
+                            <span class="session-type dialogue">Dialogue</span>
+                        </div>
+                        
+                        <div class="agenda-session-card" data-type="networking" data-title="Networking Lunch" data-time="12:45–13:45" data-description="Lunch session with networking opportunities.">
+                            <div class="session-time">
+                                <i class="fas fa-clock"></i>12:45–13:45
+                            </div>
+                            <div class="session-title">Networking Lunch</div>
+                            <div class="session-description">
+                                Lunch session with networking opportunities.
+                            </div>
+                            <span class="session-type networking">Networking</span>
+                        </div>
+                        
+                        <div class="agenda-session-card" data-type="panel" data-title="Buyers' Forum & Procurement Pitches" data-time="13:45–15:00" data-description="Forum for buyers and procurement pitches from various sectors.">
+                            <div class="session-time">
+                                <i class="fas fa-clock"></i>13:45–15:00
+                            </div>
+                            <div class="session-title">Buyers' Forum & Procurement Pitches</div>
+                            <div class="session-description">
+                                Forum for buyers and procurement pitches from various sectors.
+                            </div>
+                            <span class="session-type panel">Panel</span>
+                        </div>
+                        
+                        <div class="agenda-session-card" data-type="dialogue" data-title="Deal Rooms, B2G Clinics, Media Studio" data-time="13:45–17:30 (parallel)" data-description="Parallel activities including deal rooms, business-to-government clinics, and media interviews.">
+                            <div class="session-time">
+                                <i class="fas fa-clock"></i>13:45–17:30 (parallel)
+                            </div>
+                            <div class="session-title">Deal Rooms, B2G Clinics, Media Studio</div>
+                            <div class="session-description">
+                                Parallel activities including deal rooms, business-to-government clinics, and media interviews.
+                            </div>
+                            <span class="session-type dialogue">Dialogue</span>
+                        </div>
+                        
+                        <div class="agenda-session-card" data-type="panel" data-title="Capital Panel — EXIM/DFIs, Private Credit & Green Guarantees" data-time="15:05–15:45" data-description="Panel discussion on capital sources including EXIM, DFIs, private credit, and green guarantees.">
+                            <div class="session-time">
+                                <i class="fas fa-clock"></i>15:05–15:45
+                            </div>
+                            <div class="session-title">Capital Panel — EXIM/DFIs, Private Credit & Green Guarantees</div>
+                            <div class="session-description">
+                                Panel discussion on capital sources including EXIM, DFIs, private credit, and green guarantees.
+                            </div>
+                            <span class="session-type panel">Panel</span>
+                        </div>
+                        
+                        <div class="agenda-session-card" data-type="panel" data-title="Women in Growth Economies — From SHG to Scale" data-time="15:50–16:30" data-description="Panel on the role of women in growth economies, from self-help groups to scalable enterprises.">
+                            <div class="session-time">
+                                <i class="fas fa-clock"></i>15:50–16:30
+                            </div>
+                            <div class="session-title">Women in Growth Economies — From SHG to Scale</div>
+                            <div class="session-description">
+                                Panel on the role of women in growth economies, from self-help groups to scalable enterprises.
+                            </div>
+                            <span class="session-type panel">Panel</span>
+                        </div>
+                        
+                        <div class="agenda-session-card" data-type="dialogue" data-title="Skilling → Enterprise: SSC MoUs, apprenticeship targets" data-time="16:35–17:10" data-description="Discussion on the transition from skilling to enterprise, including SSC MoUs and apprenticeship targets.">
+                            <div class="session-time">
+                                <i class="fas fa-clock"></i>16:35–17:10
+                            </div>
+                            <div class="session-title">Skilling → Enterprise: SSC MoUs, apprenticeship targets</div>
+                            <div class="session-description">
+                                Discussion on the transition from skilling to enterprise, including SSC MoUs and apprenticeship targets.
+                            </div>
+                            <span class="session-type dialogue">Dialogue</span>
+                        </div>
+                        
+                        <div class="agenda-session-card" data-type="networking" data-title="Closing / Cultural Evening & Partners' Gala" data-time="17:15–" data-description="Closing ceremony followed by cultural evening and partners' gala dinner.">
+                            <div class="session-time">
+                                <i class="fas fa-clock"></i>17:15–
+                            </div>
+                            <div class="session-title">Closing / Cultural Evening & Partners' Gala</div>
+                            <div class="session-description">
+                                Closing ceremony followed by cultural evening and partners' gala dinner.
+                            </div>
+                            <span class="session-type networking">Networking</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="tab-pane fade" id="day3" role="tabpanel">
+                    <div class="agenda-day-header">
+                        <i class="fas fa-calendar-day me-2"></i>DAY 3 — Startup Bharat Expo & Pitch Arena (Fri, 31 Jan)
+                    </div>
+                    
+                                      
+                    <div class="agenda-sessions-container">
+                        <div class="agenda-session-card" data-type="networking" data-title="Expo and Pitches" data-time="09:00–17:30" data-description="Join us for an exciting day of innovation, entrepreneurship, and networking as startups showcase their groundbreaking ideas and compete for investment opportunities.">
+                            <div class="session-time">
+                                <i class="fas fa-clock"></i>09:00–17:30
+                            </div>
+                            <div class="session-title">Expo and Pitches</div>
+                            <div class="session-description">
+                                Join us for an exciting day of innovation, entrepreneurship, and networking as startups showcase their groundbreaking ideas and compete for investment opportunities.
+                            </div>
+                            <span class="session-type networking">Networking</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Session Detail Modal -->
+    <div id="sessionModal" class="session-modal">
+        <div class="session-modal-content">
+            <div class="session-modal-header">
+                <h3 class="session-modal-title" id="modalTitle"></h3>
+                <span class="session-modal-close" id="modalClose">&times;</span>
+            </div>
+            <div class="session-modal-body">
+                <div class="session-modal-time">
+                    <i class="fas fa-clock"></i>
+                    <span id="modalTime"></span>
+                </div>
+                <div class="session-modal-type" id="modalType"></div>
+                <p id="modalDescription"></p>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Chief Patrons Section -->
+    <section id="chief-patrons" class="section">
+        <div class="container">
+            <h2 class="section-title">Proposed Chief Patrons</h2>
+            <p class="section-subtitle">Visionaries who are shaping India's economic future</p>
+            
+            <div class="row">
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="speaker-card">
+                        <img src="images/Nirmala-Sitaraman.jpg" alt="Nirmala Sitaraman" class="speaker-image">
+                        <h5 class="speaker-name">Ms. Nirmala Sitharaman</h5>
+                        <p class="speaker-title">Minister of Finance and Corporate Affairs</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="speaker-card">
+                        <img src="images/Piyush-Goyal.jpg" alt="Piyush Vedprakash Goyal" class="speaker-image">
+                        <h5 class="speaker-name">Piyush Vedprakash Goyal</h5>
+                        <p class="speaker-title">Union Minister of Commerce & Industry</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="speaker-card">
+                        <img src="images/prahalad-Joshi.jpg" alt="Prahalad Joshi.jpg" class="speaker-image">
+                        <h5 class="speaker-name">Prahalad Joshi</h5>
+                        <p class="speaker-title">Minister of Consumer Affairs, Food and Public Distribution</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="speaker-card">
+                        <img src="images/Shobha-Karandlaje.jpg" alt="Shobha Karandlaje" class="speaker-image">
+                        <h5 class="speaker-name">Ms. Shobha Karandlaje</h5>
+                        <p class="speaker-title">Minister of State for Ministry of Labour and Employment, Ministry of Micro, Small and Medium Enterprises</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="speaker-card">
+                        <img src="images/Dr.-V-Anantha-Nageshwaran.jpg" alt="Dr. V. Anantha Nageswaran" class="speaker-image">
+                        <h5 class="speaker-name">Dr. V. Anantha Nageswaran</h5>
+                        <p class="speaker-title">Chief Economic Advisor to the Government of India</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="speaker-card">
+                        <img src="images/Nitin-Gadkari.jpg" alt="Nitin Gadkari" class="speaker-image">
+                        <h5 class="speaker-name">Nitin Gadkari</h5>
+                        <p class="speaker-title">Minister of Road Transport and Highways of India</p>
+                    </div>
+                </div>
+                
+
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="speaker-card">
+                        <img src="images/Dharmendra-pradhan.jpg" alt="Dharmendra Pradhan" class="speaker-image">
+                        <h5 class="speaker-name">Shri Dharmendra Pradhan</h5>
+                        <p class="speaker-title">Hon'ble Minister of Eductaion Government of India</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="speaker-card">
+                        <img src="images/Kinjarapu-rammohan-naidu.jpg" alt="Kinjarapu Rammohan Naidu.jpg" class="speaker-image">
+                        <h5 class="speaker-name">Shri Kinjarapu Rammohan Naidu</h5>
+                        <p class="speaker-title">Hon'ble Minister of Civil Aviation Government of India</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="speaker-card">
+                        <img src="images/Ashwini-vaishnaw.jpg" alt="Ashwini Vaishnaw.jpg" class="speaker-image">
+                        <h5 class="speaker-name">Shri Ashwini Vaishnaw</h5>
+                        <p class="speaker-title">Hon'ble Minister of Railways; Electronics & Information Technology and Information & Broadcasting, Government of India</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="speaker-card">
+                        <img src="images/Bhupendra-yadav.jpg" alt="Bhupendra Yadav" class="speaker-image">
+                        <h5 class="speaker-name">Shri Bhupendra Yadav</h5>
+                        <p class="speaker-title">Hon'ble Minister of Environment, Forst and Climate Change Government of India</p>
+                    </div>
+                </div>
+
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="speaker-card">
+                        <img src="images/Hardeep-singh-puri.jpg" alt="Hardeep Singh Puri" class="speaker-image">
+                        <h5 class="speaker-name">Shri Hardeep Singh Puri</h5>
+                        <p class="speaker-title">Hon'ble Minister of Petroleum & Natural Gas, Government of India</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="speaker-card">
+                        <img src="images/Mansukh-mandaviya.jpg" alt="Mansukh Mandaviya" class="speaker-image">
+                        <h5 class="speaker-name">Shri Mansukh Mandaviya</h5>
+                        <p class="speaker-title">Hon'ble Minister of Labour & Employment and Youth Affairs & Sports Government of India</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="speaker-card">
+                        <img src="images/Shashikanta-das.jpg" alt="Shaktikanta Das" class="speaker-image">
+                        <h5 class="speaker-name">Shri Shaktikanta Das</h5>
+                        <p class="speaker-title">Principal Secretary-2 to the Prime Minister of India</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="speaker-card">
+                        <img src="images/NK-Singh.jpg" alt="N K Singh" class="speaker-image">
+                        <h5 class="speaker-name">Shri N K Singh</h5>
+                        <p class="speaker-title">Chairman, XV<sup>th</sup> Finance Commission and President, Institute of Economic Growth</p>
+                    </div>
+                </div>
+
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="speaker-card">
+                        <img src="images/Rajiv-Gauba.jpg" alt="Rajiv Gauba" class="speaker-image">
+                        <h5 class="speaker-name">Shri Rajiv Gauba</h5>
+                        <p class="speaker-title">Member NITI Aayog</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="speaker-card">
+                        <img src="images/Rajesh-Kumar-Singh.jpg" alt="Rajesh Kumar Singh" class="speaker-image">
+                        <h5 class="speaker-name">Shri Rajesh Kumar Singh</h5>
+                        <p class="speaker-title">Secretary, Ministry of Defence</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="speaker-card">
+                        <img src="images/Sanjay-Kumar.jpg" alt="Sanjay Kumar" class="speaker-image">
+                        <h5 class="speaker-name">Shri Sanjay Kumar</h5>
+                        <p class="speaker-title">Secretary, Department of School Education & Literacy</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="speaker-card">
+                        <img src="images/Debashree-Mukherjee.jpg" alt="Ms Debashree Mukherjee" class="speaker-image">
+                        <h5 class="speaker-name">Ms Debashree Mukherjee</h5>
+                        <p class="speaker-title">Secretary, Ministry of Skill Development and Entrepreneurship</p>
+                    </div>
+                </div>
+
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="speaker-card">
+                        <img src="images/Saurabh-Garg.jpg" alt="Saurabh Garg" class="speaker-image">
+                        <h5 class="speaker-name">Dr Saurabh Garg5>
+                        <p class="speaker-title">Secretary, Ministry of Statistics and Programme Implementation</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="speaker-card">
+                        <img src="images/Neeraj-Mittal.jpg" alt="Dr Neeraj Mittal" class="speaker-image">
+                        <h5 class="speaker-name">Dr Neeraj Mittal</h5>
+                        <p class="speaker-title">Secretary, Ministry of Skill Petroleum & Natural Gas</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="speaker-card">
+                        <img src="images/Ashok-KK-meena.jpg" alt="Ashok K K Meena" class="speaker-image">
+                        <h5 class="speaker-name">Shri Ashok K K Meena</h5>
+                        <p class="speaker-title">Secretary, Department of Drinking Water & Sanitation</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="speaker-card">
+                        <img src="images/Deepti-gaur-mukerjee.jpg" alt="Ms Deepti Gaur Mukerjee" class="speaker-image">
+                        <h5 class="speaker-name">Ms Deepti Gaur Mukerjee</h5>
+                        <p class="speaker-title">Secretary, Ministry of Corporate Affairs</p>
+                    </div>
+                </div>
+
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="speaker-card">
+                        <img src="images/Amardeep-singh-bhatia.jpg" alt="Amardeep Singh Bhatia" class="speaker-image">
+                        <h5 class="speaker-name">Shri Amardeep Singh Bhatia</h5>
+                        <p class="speaker-title">Secretary, Department for Promotion of Industry and Internal Trade</p>
+                    </div>
+                </div>
+
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="speaker-card">
+                        <img src="images/anuradha-thakur.jpg" alt="Ms Anuradha Thakur" class="speaker-image">
+                        <h5 class="speaker-name">Ms Anuradha Thakur</h5>
+                        <p class="speaker-title">Secretary, Department of Economic Affairs</p>
+                    </div>
+                </div>
+
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="speaker-card">
+                        <img src="images/Rajesh-agarwal.jpg" alt="Rajesh Agrawal" class="speaker-image">
+                        <h5 class="speaker-name">Shri Rajesh Agrawal</h5>
+                        <p class="speaker-title">Secretary, Department of Commerce Ministry of Commerce and Industry</p>
+                    </div>
+                </div>
+
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="speaker-card">
+                        <img src="images/Abhishek-Singh.jpg" alt="Abhishek Singh" class="speaker-image">
+                        <h5 class="speaker-name">Shri Abhishek Singh</h5>
+                        <p class="speaker-title">Director General, National Testing Agency Ministry of Education</p>
+                    </div>
+                </div>
+
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="speaker-card">
+                        <img src="images/Rohit-Kansal.jpg" alt="Rohit Kansal" class="speaker-image">
+                        <h5 class="speaker-name">Shri Rohit Kansal</h5>
+                        <p class="speaker-title">Secretary, Ministry of Rural Development</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="speaker-card">
+                        <img src="images/Smriti-Zubin-Irani.jpg" alt="Smt Smriti Zubin Irani" class="speaker-image">
+                        <h5 class="speaker-name">Smt Smriti Zubin Irani</h5>
+                        <p class="speaker-title">Founder and Chairperson, Alliance for Global Good: Gender Equity and Equality</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="speaker-card">
+                        <img src="images/Suresh-Prabhu.jpg" alt="Suresh Prabhu" class="speaker-image">
+                        <h5 class="speaker-name">Shri Suresh Prabhu</h5>
+                        <p class="speaker-title">Global Thought Leader, Former Union Cabinet Minister, G20 & G7 Sherpa, Policy Strategist and Sustainability Advocate</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="speaker-card">
+                        <img src="images/Dr-VK-Paul.jpg" alt="Dr V K Paul" class="speaker-image">
+                        <h5 class="speaker-name">Dr V K Paul</h5>
+                        <p class="speaker-title">Former Memberv(Health) NITI Aayog</p>
+                    </div>
+                </div>
+                
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="speaker-card">
+                        <img src="images/Anandrao-V-Patil.jpg" alt="Anandrao V Patil" class="speaker-image">
+                        <h5 class="speaker-name">Shri Anandrao V Patil</h5>
+                        <p class="speaker-title">Additional Secretary Department of Higher Education</p>
+                    </div>
+                </div>
+
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="speaker-card">
+                        <img src="images/Prashant-Agarwal.jpg" alt="Prashant Agrawal" class="speaker-image">
+                        <h5 class="speaker-name">Shri Prashant Agrawal</h5>
+                        <p class="speaker-title">Additional Secretary (South) Ministry of External Affairs</p>
+                    </div>
+                </div>
+
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="speaker-card">
+                        <img src="images/Jyotiraditya-M-Scindia.jpg" alt="Jyotiraditya Scindia" class="speaker-image">
+                        <h5 class="speaker-name">Jyotiraditya Scindia</h5>
+                        <p class="speaker-title">Minister of Communications of India</p>
+                    </div>
+                </div>
+
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="speaker-card">
+                        <img src="images/V.somanna.jpg" alt="V Somanna" class="speaker-image">
+                        <h5 class="speaker-name">V. Somanna</h5>
+                        <p class="speaker-title">Union Minister of State</p>
+                    </div>
+                </div>
+				
+				<!--<div class="col-md-3 col-sm-6 mb-4">
+                    <div class="speaker-card">
+                        <img src="https://economicgrowth-summit.com/images/Siddaramaiah.jpg" alt="Siddaramaiah" class="speaker-image">
+                        <h5 class="speaker-name">Siddaramaiah</h5>
+                        <p class="speaker-title">Chief Minister of Karnataka</p>
+                    </div>
+                </div>-->
+				
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="speaker-card">
+                        <img src="images/DK-Shivkumar.jpg" alt="D. K. Shivakumar" class="speaker-image">
+                        <h5 class="speaker-name">D. K. Shivakumar</h5>
+                        <p class="speaker-title">Chief Minister of Karnataka</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="speaker-card">
+                        <img src="images/HD-Kumaraswamy.jpg" alt="H. D. Kumaraswamy" class="speaker-image">
+                        <h5 class="speaker-name">H. D. Kumaraswamy</h5>
+                        <p class="speaker-title">Minister of Heavy Industries and Steel</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="speaker-card">
+                        <img src="images/Dr.-Shalini-Rajneesh.jpg" alt="Dr Shalini Rajneesh IAS" class="speaker-image">
+                        <h5 class="speaker-name">Dr Shalini Rajneesh IAS</h5>
+                        <p class="speaker-title">Chief Secretary of Government Karnataka</p>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- Karnataka Leaders Section -->
+    <section id="karnataka-leaders" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">Karnataka Leaders</h2>
+            <p class="section-subtitle">Changemakers redefining Karnataka's development journey</p>
+            
+            <div class="row">
+                
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="speaker-card">
+                        <img src="images/Dr.-J-R-Bangera.jpg" alt="Dr. J R Bangera" class="speaker-image">
+                        <h5 class="speaker-name">Dr. J R Bangera</h5>
+                        <p class="speaker-title">Member – National MSME Board Ministry of MSME GoI and Industry Leader Former President FKCCI</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="speaker-card">
+                        <img src="images/Trivikram-Joshi.jpg" alt="Trivikram Joshi" class="speaker-image">
+                        <h5 class="speaker-name">Trivikram Joshi</h5>
+                        <p class="speaker-title">Former President of Raichur Chamber of Commerce & Industry, District Governor RI Dist.3160</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="speaker-card">
+                        <img src="images/K-Ravi.jpg" alt="K Ravi" class="speaker-image">
+                        <h5 class="speaker-name">CA K Ravi </h5>
+                        <p class="speaker-title">Senior Vice President for the Bangalore Chamber of Industry and Commerce (BCIC) and Former President of FKCCI</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="speaker-card">
+                        <img src="images/sai-ram-prasad.jpg" alt="Sai Ram Prasad" class="speaker-image">
+                        <h5 class="speaker-name">Sai Ram Prasad</h5>
+                        <p class="speaker-title">FKCCI – Federation of Karnataka Chambers of Commerce and Industry</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="speaker-card">
+                        <img src="images/Sudhakar-S-Shetty.jpg" alt="Sudhakar S Shetty" class="speaker-image">
+                        <h5 class="speaker-name">Sudhakar S Shetty</h5>
+                        <p class="speaker-title">Former President of FKCCI</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="speaker-card">
+                        <img src="images/b-p-Shashidhar.jpg" alt="B. P. Shashidhar" class="speaker-image">
+                        <h5 class="speaker-name">B. P. Shashidhar</h5>
+                        <p class="speaker-title">FKCCI VICE PRESIDENT </p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="speaker-card">
+                        <img src="images/Ramesh-Shivanna.jpg" alt="N. S. Srinivasa Murthy" class="speaker-image">
+                        <h5 class="speaker-name">Ramesh Shivanna</h5>
+                        <p class="speaker-title">Partner at Pride world power co.,</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="speaker-card">
+                        <img src="images/N.S.-Srinivasa-Murthy.jpg" alt="N. S. Srinivasa Murthy" class="speaker-image">
+                        <h5 class="speaker-name">N. S. Srinivasa Murthy</h5>
+                        <p class="speaker-title">Honorary Consul General of Vietnam for Karnataka</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="speaker-card">
+                        <img src="images/Manoj-Agarwal.jpg" alt="N. S. Srinivasa Murthy" class="speaker-image">
+                        <h5 class="speaker-name">Mr. Manoj Agarwal</h5>
+                        <p class="speaker-title">Managing Partner Seafund</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="speaker-card">
+                        <img src="images/Dr-Damodar.jpg" alt="N. S. Srinivasa Murthy" class="speaker-image">
+                        <h5 class="speaker-name">Dr. Damodar</h5>
+                        <p class="speaker-title">Regional Manager SBI</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Proposed Speakers Section -->
+    <section id="speakers" class="section">
+        <div class="container">
+            <h2 class="section-title">Proposed Speakers</h2>
+            <p class="section-subtitle">Industry leaders and visionaries shaping India's economic future</p>
+            
+            <div class="row">
+			
+			<div class="col-md-3 col-sm-6 mb-4">
+                    <div class="speaker-card">
+                        <img src="images/M.-B.-Patil.jpg" alt="M. B. Patil" class="speaker-image">
+                        <h5 class="speaker-name">M. B. Patil</h5>
+                        <p class="speaker-title">Karnataka Minister for Large & Medium Industries</p>
+                    </div>
+                </div>
+				
+				<div class="col-md-3 col-sm-6 mb-4">
+                    <div class="speaker-card">
+                        <img src="images/Nandan-Nilekani.jpg" alt="Nandan Nilekani" class="speaker-image">
+                        <h5 class="speaker-name">Nandan Nilekani</h5>
+                        <p class="speaker-title">Co-founder & Non-Executive Chairman, Infosys</p>
+                    </div>
+                </div>
+				
+				 <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="speaker-card">
+                        <img src="images/Dr.-R.S.-Sharma.jpg" alt="Dr. R.S. Sharma" class="speaker-image">
+                        <h5 class="speaker-name">Dr. R.S. Sharma</h5>
+                        <p class="speaker-title">Non-Executive Chairperson of ONDC (Open Network for Digital Commerce) </p>
+                    </div>
+                </div>
+				
+                
+                
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="speaker-card">
+                        <img src="images/Herve-Delphin.jpg" alt="Hervé Delphin" class="speaker-image">
+                        <h5 class="speaker-name">Hervé Delphin</h5>
+                        <p class="speaker-title">Ambassador, Delegation of the European Union to India</p>
+                    </div>
+                </div>
+				
+				<div class="col-md-3 col-sm-6 mb-4">
+                    <div class="speaker-card">
+                        <img src="images/Sanjay-Kumar-Agarwal.jpg" alt="Sanjay Kumar Agarwal" class="speaker-image">
+                        <h5 class="speaker-name">Sanjay Kumar Agarwal</h5>
+                        <p class="speaker-title">Chairman, CBIC</p>
+                    </div>
+                </div>
+				
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="speaker-card">
+                        <img src="images/T.-V.-Narendran.jpg" alt="T. V. Narendran" class="speaker-image">
+                        <h5 class="speaker-name">T. V. Narendran</h5>
+                        <p class="speaker-title">CEO & MD, Tata Steel</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="speaker-card">
+                        <img src="images/Jayant-Acharya.jpg" alt="Jayant Acharya" class="speaker-image">
+                        <h5 class="speaker-name">Jayant Acharya</h5>
+                        <p class="speaker-title">Jt MD & CEO, JSW Steel</p>
+                    </div>
+                </div>
+                
+                
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="speaker-card">
+                        <img src="images/Gunjan-Krishna-IAS.jpg" alt="Gunjan Krishna" class="speaker-image">
+                        <h5 class="speaker-name">Gunjan Krishna, IAS</h5>
+                        <p class="speaker-title">Commissioner for Industrial Development</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="speaker-card">
+                        <img src="images/Salil-Parekh.jpg" alt="Salil Parekh" class="speaker-image">
+                        <h5 class="speaker-name">Salil Parekh</h5>
+                        <p class="speaker-title">CEO & MD, Infosys</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="speaker-card">
+                        <img src="images/Kiran-Mazumdar-Shaw.jpg" alt="Kiran Mazumdar-Shaw" class="speaker-image">
+                        <h5 class="speaker-name">Kiran Mazumdar-Shaw</h5>
+                        <p class="speaker-title">Executive Chairperson, Biocon</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="speaker-card">
+                        <img src="images/Satish-Pai.jpg" alt="Satish Pai" class="speaker-image">
+                        <h5 class="speaker-name">Satish Pai</h5>
+                        <p class="speaker-title">MD, Hindalco</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="speaker-card">
+                        <img src="images/Tarun-Mehta.jpg" alt="Tarun Mehta" class="speaker-image">
+                        <h5 class="speaker-name">Tarun Mehta</h5>
+                        <p class="speaker-title">Co-founder & CEO, Ather Energy</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="speaker-card">
+                        <img src="images/John-Slaven.jpg" alt="John Slaven" class="speaker-image">
+                        <h5 class="speaker-name">John Slaven</h5>
+                        <p class="speaker-title">CEO, Vedanta Aluminium</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="speaker-card">
+                        <img src="images/Harsha-Bangari.jpg" alt="Harsha Bangari" class="speaker-image">
+                        <h5 class="speaker-name">Harsha Bangari</h5>
+                        <p class="speaker-title">MD, India EXIM Bank/SIDBI</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="speaker-card">
+                        <img src="images/Ajay-Sahai.jpg" alt="Ajay Sahai" class="speaker-image">
+                        <h5 class="speaker-name">Ajay Sahai</h5>
+                        <p class="speaker-title">DG & CEO, FIEO</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="speaker-card">
+                        <img src="images/Shri-Sarangi-Kumar-Sarangi.jpg" alt="Shri Sarangi Kumar Sarangi" class="speaker-image">
+                        <h5 class="speaker-name">Shri Sarangi Kumar Sarangi</h5>
+                        <p class="speaker-title">Director General</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="speaker-card">
+                        <img src="images/Debjani-Ghosh.jpg" alt="Debjani Ghosh" class="speaker-image">
+                        <h5 class="speaker-name">Debjani Ghosh</h5>
+                        <p class="speaker-title">President (2018-24) NASSCOM</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="speaker-card">
+                        <img src="images/Namita-Thapar.jpg" alt="Namita Thapar" class="speaker-image">
+                        <h5 class="speaker-name">Namita Thapar</h5>
+                        <p class="speaker-title">ED, Emcure Pharmaceuticals</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="speaker-card">
+                        <img src="images/Harshil-Mathur.jpg" alt="Harshil Mathur" class="speaker-image">
+                        <h5 class="speaker-name">Harshil Mathur</h5>
+                        <p class="speaker-title">CEO & Co-founder, Razorpay</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="speaker-card">
+                        <img src="images/Sameer-Nigam.jpg" alt="Sameer Nigam" class="speaker-image">
+                        <h5 class="speaker-name">Sameer Nigam</h5>
+                        <p class="speaker-title">Founder & CEO, PhonePe</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="speaker-card">
+                        <img src="images/Nikhil-Kamath.jpg" alt="Nikhil Kamath" class="speaker-image">
+                        <h5 class="speaker-name">Nikhil Kamath</h5>
+                        <p class="speaker-title">Co-founder, Zerodha</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="speaker-card">
+                        <img src="images/Shaji-KV.jpg" alt="Shaji K. V." class="speaker-image">
+                        <h5 class="speaker-name">Shaji K. V.</h5>
+                        <p class="speaker-title">Chairman, NABARD</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="speaker-card">
+                        <img src="images/Vibhav-Kant-Upadhyay.jpg" alt="Vibhav Kant Upadhyay" class="speaker-image">
+                        <h5 class="speaker-name">Vibhav Kant Upadhyay</h5>
+                        <p class="speaker-title">India Center Foundation Chairman</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="speaker-card">
+                        <img src="images/Amitabh-Kant.jpg" alt="Amitabh Kant" class="speaker-image">
+                        <h5 class="speaker-name">Shri Amitabh Kant</h5>
+                        <p class="speaker-title">Former G20 Sherpa for India</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="speaker-card">
+                        <img src="images/Claude-Samanjda.jpg" alt="Claude Smadja" class="speaker-image">
+                        <h5 class="speaker-name">Claude Smadja</h5>
+                        <p class="speaker-title">Former World Economic Forum (WEF) MD</p>
+                    </div>
+                </div>
+				<div class="col-md-3 col-sm-6 mb-4">
+                    <div class="speaker-card">
+                        <img src="images/Arun-Kumar-Singh.jpg" alt="Lawrence Wang" class="speaker-image">
+                        <h5 class="speaker-name">Arun Kumar Singh</h5>
+                        <p class="speaker-title">Chairman and CEO of ONGC</p>
+                    </div>
+                </div>
+				
+				<div class="col-md-3 col-sm-6 mb-4">
+                    <div class="speaker-card">
+                        <img src="images/Shri-Manoj-Mittal.jpg" alt="Lawrence Wang" class="speaker-image">
+                        <h5 class="speaker-name">Shri Manoj Mittal</h5>
+                        <p class="speaker-title">Chairman & Managing Director of SIDBI</p>
+                    </div>
+                </div>
+				
+				<div class="col-md-3 col-sm-6 mb-4">
+                    <div class="speaker-card">
+                        <img src="images/Ajay-Banga.jpg" alt="Ajay Banga" class="speaker-image">
+                        <h5 class="speaker-name">Ajay Banga</h5>
+                        <p class="speaker-title">President of the World Bank Group </p>
+                    </div>
+                </div>
+				
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="speaker-card">
+                        <img src="images/C-S-Shetty.jpg" alt="Challa Sreenivasulu Setty" class="speaker-image">
+                        <h5 class="speaker-name">Challa Sreenivasulu Setty</h5>
+                        <p class="speaker-title">Vice President & Head (Syndications) at State Bank of India </p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="speaker-card">
+                        <img src="images/Gita-Gopinath.jpg" alt="Gita Gopinath" class="speaker-image">
+                        <h5 class="speaker-name">Gita Gopinath</h5>
+                        <p class="speaker-title">First Deputy Managing Director of the International Monetary Fund (IMF) </p>
+                    </div>
+                </div>
+                
+               
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="speaker-card">
+                        <img src="images/Duminda-Hulangamuwa-Srilanka.jpg" alt="Duminda Hulangamuwa" class="speaker-image">
+                        <h5 class="speaker-name">Duminda Hulangamuwa</h5>
+                        <p class="speaker-title">Senior Economic Advisor to the President of Sri Lanka</p>
+                    </div>
+                </div>
+				 <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="speaker-card">
+                        <img src="images/lawrence-wang.jpg" alt="Lawrence Wang" class="speaker-image">
+                        <h5 class="speaker-name">Lawrence Wang</h5>
+                        <p class="speaker-title">Prime minister and ministry of finance Singapore</p>
+                    </div>
+                </div>
+				
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="speaker-card">
+                        <img src="images/Anura-Kumara-Dissanayake.jpg" alt="Anura Kumara Dissanayake" class="speaker-image">
+                        <h5 class="speaker-name">Anura Kumara Dissanayake</h5>
+                        <p class="speaker-title">President of Sri Lanka </p>
+                    </div>
+                </div>
+               
+
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="speaker-card">
+                        <img src="images/Geetanjali-Kirloskar.jpg" alt="Lawrence Wang" class="speaker-image">
+                        <h5 class="speaker-name">Geetanjali Vikram Kirloskar</h5>
+                        <p class="speaker-title">Chairman of Kirloskar Technologies Pvt Ltd., Sakra World Hospital, and Director of Kirloskar Systems Ltd. and Toyota Tsusho Insurance Broker (India)</p>
+                    </div>
+                </div>   
+            </div>
+        </div>
+    </section>
+    
+    <section id="partner-logos" style="padding:40px 0;background:#f6f7f9;">
+  <style>
+    #partner-logos .container{max-width:1200px;margin:0 auto;padding:0 18px; margin-bottom: 60px;}
+    #partner-logos h2{font-family:Inter,system-ui,-apple-system,'Segoe UI',Roboto,Arial;margin:0 0 18px;text-align:center;font-size:28px;color:#222;}
+    #partner-logos .grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fill,minmax(140px,1fr));
+      gap:20px;
+    }
+    #partner-logos .card{
+      background:#fff;border-radius:10px;padding:14px;box-shadow:0 6px 18px rgba(12,20,40,0.06);
+      display:flex;flex-direction:column;align-items:center;text-align:center;transition:transform .18s ease,box-shadow .18s ease;
+    }
+    #partner-logos .card:hover{transform:translateY(-6px);box-shadow:0 18px 36px rgba(12,20,40,0.09);}
+    #partner-logos .logo-wrap{width:100%;height:88px;display:flex;align-items:center;justify-content:center;padding:6px;box-sizing:border-box;}
+    #partner-logos .logo-wrap img{max-height:72px;max-width:100%;object-fit:contain;display:block;}
+    #partner-logos .title{margin-top:10px;font-size:13px;color:#6b6b6b;line-height:1.1;font-family:Inter,Arial;}
+    /* Lightbox */
+    #partner-logos .lightbox{position:fixed;inset:0;display:none;align-items:center;justify-content:center;background:rgba(0,0,0,0.6);z-index:99999;padding:24px;}
+    #partner-logos .lightbox .wrap{max-width:720px;width:100%;background:#fff;border-radius:8px;padding:22px;display:flex;flex-direction:column;gap:12px;align-items:center;box-sizing:border-box;}
+    #partner-logos .lightbox img{max-width:420px;max-height:70vh;object-fit:contain;display:block;}
+    #partner-logos .lightbox .meta h3{margin:0;font-size:18px;color:#222;text-align:center;}
+    #partner-logos .close-btn{position:absolute;top:14px;right:18px;font-size:28px;color:#fff;cursor:pointer;}
+    @media (max-width:520px){ #partner-logos .logo-wrap{height:68px} #partner-logos .card{padding:10px} #partner-logos .lightbox .wrap{padding:14px} #partner-logos .lightbox img{max-width:260px} }
+  </style>
+
+  <div class="container" role="main">
+    <h2>Our Partner Network</h2>
+    <div id="logoGrid" class="grid" aria-live="polite" aria-busy="false"></div>
+  </div>
+
+  <!-- Lightbox (shows only logo and title) -->
+  <div id="logoLightbox" class="lightbox" aria-hidden="true" role="dialog" aria-modal="true">
+    <span class="close-btn" id="lbClose" aria-label="Close">✕</span>
+    <div class="wrap" role="document">
+      <img id="lbImg" src="index.html" alt="">
+      <div class="meta">
+        <h3 id="lbTitle"></h3>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function(){
+      const logos = [
+{"title":"Ministry of micro, small & medium enterprises","url":"https://vkfoundations.org/wp-content/uploads/2025/07/Ministry-of-micro-small-medium-enterprises.png"},
+{"title":"Department of Skilling","url":"https://vkfoundations.org/wp-content/uploads/2025/11/Department-of-Skilling.png"},
+{"title":"Department of Fisheries","url":"https://vkfoundations.org/wp-content/uploads/2025/11/Department-of-Fisheries.png"},
+{"title":"Government Of India","url":"https://vkfoundations.org/wp-content/uploads/2025/07/Government-Of-India.png"},
+{"title":"Department of Rural Development","url":"https://vkfoundations.org/wp-content/uploads/2025/07/Department-of-Rural-Development.png"},
+{"title":"Department of MEITY","url":"https://vkfoundations.org/wp-content/uploads/2025/11/Department-of-MEITY.png"},
+{"title":"Department of Forests","url":"https://vkfoundations.org/wp-content/uploads/2025/11/Department-of-Forests.png"},
+{"title":"National Skill Development Corporation","url":"https://vkfoundations.org/wp-content/uploads/2025/07/National-Skill-Development-Corporation.png"},
+{"title":"NSIC","url":"https://vkfoundations.org/wp-content/uploads/2025/07/NSIC.png"},
+{"title":"National Rural Livelihood Mission","url":"https://vkfoundations.org/wp-content/uploads/2025/11/National-Rural-Livelihood-Mission.png"},
+{"title":"National Institute of Micro, Small and Medium Enterprises","url":"https://vkfoundations.org/wp-content/uploads/2025/11/National-Institute-of-Micro-Small-and-Medium-Enterprises.png"},
+{"title":"Department of Youth Empowerment and Sports","url":"https://vkfoundations.org/wp-content/uploads/2025/11/Department-of-Youth-Empowerment-and-Sports.png"},
+{"title":"Association Of Women Entrepreneurs Of Karnataka","url":"https://vkfoundations.org/wp-content/uploads/2025/11/Association-Of-Women-Entrepreneurs-Of-Karnataka.png"},
+{"title":"Ministry of Women and Child Development","url":"https://vkfoundations.org/wp-content/uploads/2025/11/Ministry-of-Women-and-Child-Development.png"},
+{"title":"The Electronic Sector Skill Council of India","url":"https://vkfoundations.org/wp-content/uploads/2025/07/The-Electronic-Sector-Skill-Council-of-India.png"},
+{"title":"Electronic Services And Training Center","url":"https://vkfoundations.org/wp-content/uploads/2025/11/Electronic-Services-And-Training-Center.png"},
+{"title":"NABARD","url":"https://vkfoundations.org/wp-content/uploads/2025/07/NABARD.png"},
+{"title":"Rotary","url":"https://vkfoundations.org/wp-content/uploads/2025/07/rotary.png"},
+{"title":"UNDP","url":"https://vkfoundations.org/wp-content/uploads/2025/07/UNDP.png"},
+{"title":"Government of karnataka","url":"https://vkfoundations.org/wp-content/uploads/2025/07/Government-of-karnataka.png"},
+{"title":"IT or ITes - Sector Skill Council","url":"https://vkfoundations.org/wp-content/uploads/2025/07/IT-or-ITes-Sector-Skill-Council.png"},
+{"title":"Digital India","url":"https://vkfoundations.org/wp-content/uploads/2025/07/Digital-India.png"},
+{"title":"Telecom Sector Skill Council","url":"https://vkfoundations.org/wp-content/uploads/2025/07/Telecom-Sector-Skill-Council.png"},
+{"title":"The BFSI Sector Skill Council of India","url":"https://vkfoundations.org/wp-content/uploads/2025/07/The-BFSI-Sector-Skill-Council-of-India.png"},
+{"title":"Retailers Association's Skill Council of India","url":"https://vkfoundations.org/wp-content/uploads/2025/07/Retailers-Associations-Skill-Council-of-India.png"},
+{"title":"Media & Entertainment Skill Council","url":"https://vkfoundations.org/wp-content/uploads/2025/07/Media-Entertainment-Skill-Council.png"},
+{"title":"Gem and Jewellery Skill Council of India","url":"https://vkfoundations.org/wp-content/uploads/2025/07/Gem-and-Jewellery-Skill-Council-of-India.png"},
+{"title":"The Healthcare Sector Skill Council","url":"https://vkfoundations.org/wp-content/uploads/2025/07/The-Healthcare-Sector-Skill-Council.png"},
+{"title":"Agriculture Skill Council of India","url":"https://vkfoundations.org/wp-content/uploads/2025/07/Agriculture-Skill-Council-of-India.png"},
+{"title":"Automotive Skills Development Council","url":"https://vkfoundations.org/wp-content/uploads/2025/07/Automotive-Skills-Development-Council.png"},
+{"title":"Capital Goods Skill Council","url":"https://vkfoundations.org/wp-content/uploads/2025/07/Capital-Goods-Skill-Council.png"},
+{"title":"Leather Sector Skill Council","url":"https://vkfoundations.org/wp-content/uploads/2025/07/Leather-Sector-Skill-Council.png"},
+{"title":"Indian Pluambing Skills Council","url":"https://vkfoundations.org/wp-content/uploads/2025/07/Indian-Plumbing-Skills-Council.png"},
+{"title":"Construction Skill Development Council of India","url":"https://vkfoundations.org/wp-content/uploads/2025/07/Construction-Skill-Development-Council-of-India.png"},
+{"title":"Security Sector Skill Development Council","url":"https://vkfoundations.org/wp-content/uploads/2025/07/Security-Sector-Skill-Development-Council.png"},
+{"title":"Rubber Skill Development Council","url":"https://vkfoundations.org/wp-content/uploads/2025/07/Rubber-Skill-Development-Council.png"},
+{"title":"National Small Industries Corporation","url":"https://vkfoundations.org/wp-content/uploads/2025/11/NSI-C.png"},
+{"title":"Tribes India","url":"https://vkfoundations.org/wp-content/uploads/2025/11/Tribes-India.png"},
+{"title":"Institute for Design of Electronic Measuring Instruments","url":"https://vkfoundations.org/wp-content/uploads/2025/11/Institute-for-Design-of-Electronic-Measuring-Instruments.png"},
+{"title":"TiE Bangalore","url":"https://vkfoundations.org/wp-content/uploads/2025/11/TiE-Bangalore.png"},
+{"title":"CISCO","url":"https://vkfoundations.org/wp-content/uploads/2025/11/CISCO.png"},
+{"title":"OISCA International","url":"https://vkfoundations.org/wp-content/uploads/2025/07/OISCA-International.png"},
+{"title":"Global Alliance for Mass Entrepreneurship","url":"https://vkfoundations.org/wp-content/uploads/2025/11/Global-Alliance-for-Mass-Entrepreneurship.png"},
+{"title":"Microland Foundation","url":"https://vkfoundations.org/wp-content/uploads/2025/11/Microland-Foundation.png"},
+{"title":"Deshpande Foundation","url":"https://vkfoundations.org/wp-content/uploads/2025/11/Deshpande-Foundation.png"},
+{"title":"Common Service Center","url":"https://vkfoundations.org/wp-content/uploads/2025/11/Common-Service-Center.png"},
+{"title":"eMERG","url":"https://vkfoundations.org/wp-content/uploads/2025/07/eMERG.png"},
+{"title":"sidbi","url":"https://vkfoundations.org/wp-content/uploads/2025/07/sidbi.png"},
+{"title":"Quality council of india","url":"https://vkfoundations.org/wp-content/uploads/2025/07/Quality-council-of-india.png"},
+{"title":"INFOPACE ILABHUB Co Workspace","url":"https://vkfoundations.org/wp-content/uploads/2025/09/Ilabhub-sdg-summit.jpg"},
+{"title":"Infowise Startup Catalysts","url":"https://vkfoundations.org/wp-content/uploads/2025/09/Infowise-sdg-summit.jpg"},
+{"title":"Infopace Management Pvt Ltd","url":"https://vkfoundations.org/wp-content/uploads/2025/09/infopace-sdg-summit.jpg"},
+{"title":"Ipreneur Startup Accelerator","url":"https://vkfoundations.org/wp-content/uploads/2025/09/ipreneur-sdg-summit.jpg"},
+{"title":"iSETiLAB Incubator Foundation","url":"https://vkfoundations.org/wp-content/uploads/2025/09/isetilab-sdg-summit.jpg"},
+{"title":"ABB Ltd","url":"https://vkfoundations.org/wp-content/uploads/2025/09/ABB.jpg"},
+{"title":"Robert Bosch GmbH","url":"https://vkfoundations.org/wp-content/uploads/2025/09/bosch.jpg"},
+{"title":"Indian Institute of Technology Chennai","url":"https://vkfoundations.org/wp-content/uploads/2025/11/Indian-Institute-of-Technology-Chennai.png"},
+{"title":"IIM Bangalore","url":"https://vkfoundations.org/wp-content/uploads/2025/11/IIM-Bangalore-Logo-Clipart.png"},
+{"title":"PES University","url":"https://vkfoundations.org/wp-content/uploads/2025/11/PES-University.png"},
+{"title":"Nitte Meenakshi Institute of Technology","url":"https://vkfoundations.org/wp-content/uploads/2025/11/Nitte-Meenakshi-Institute-of-Technology.png"},
+{"title":"BNM Institute of Technology","url":"https://vkfoundations.org/wp-content/uploads/2025/11/BNM-Institute-of-Technology.png"},
+{"title":"REVA University","url":"https://vkfoundations.org/wp-content/uploads/2025/11/REVA-University.png"},
+{"title":"Manipal University","url":"https://vkfoundations.org/wp-content/uploads/2025/11/Manipal-University.png"},
+{"title":"RV College of Engineering","url":"https://vkfoundations.org/wp-content/uploads/2025/09/RV-College-of-Engineering.jpg"},
+{"title":"Tumkur University","url":"https://vkfoundations.org/wp-content/uploads/2025/11/Tumkur-University.png"},
+{"title":"Chanakya University","url":"https://vkfoundations.org/wp-content/uploads/2025/09/Chanakya-University.jpg"},
+{"title":"ISBR Business School","url":"https://vkfoundations.org/wp-content/uploads/2025/09/ISBR-Business-School.jpg"},
+{"title":"Impact College of Engineering and Applied Sciences","url":"https://vkfoundations.org/wp-content/uploads/2025/09/Impact-College-of-Engineering-and-Applied-Sciences.jpg"},
+{"title":"Indus Business Academy","url":"https://vkfoundations.org/wp-content/uploads/2025/09/Indus-Business-Academy.jpg"},
+{"title":"Acharya Institute of Technology","url":"https://vkfoundations.org/wp-content/uploads/2025/09/Acharya-Institute-of-Technology.jpg"},
+{"title":"Don Bosco Institute of Technology","url":"https://vkfoundations.org/wp-content/uploads/2025/09/Don-Bosco-Institute-of-Technology.jpg"},
+{"title":"Bangalore Institute of Technology","url":"https://vkfoundations.org/wp-content/uploads/2025/09/Bangalore-Institute-of-Technology.jpg"},
+{"title":"BMS CE","url":"https://vkfoundations.org/wp-content/uploads/2025/09/BMS-CE.jpg"},
+{"title":"BMS IT","url":"https://vkfoundations.org/wp-content/uploads/2025/09/BMS-IT.jpg"},
+{"title":"Global Academy of Technology","url":"https://vkfoundations.org/wp-content/uploads/2025/09/Global-Academy-of-Technology.jpg"},
+{"title":"M S Ramaiah University of Applied Sciences","url":"https://vkfoundations.org/wp-content/uploads/2025/09/M-S-Ramaiah-University.jpg"},
+{"title":"AIMS","url":"https://vkfoundations.org/wp-content/uploads/2025/09/AIMS.png"},
+{"title":"Alvas","url":"https://vkfoundations.org/wp-content/uploads/2025/11/Alvas.png"},
+{"title":"Cambridge Institute of Technology","url":"https://vkfoundations.org/wp-content/uploads/2025/11/Cambridge-Institute-of-Technology.png"},
+{"title":"Central University of Karnataka","url":"https://vkfoundations.org/wp-content/uploads/2025/11/Central-University-of-Karnataka.png"},
+{"title":"Guru Nanak Degree and Post-Graduation","url":"https://vkfoundations.org/wp-content/uploads/2025/11/Guru-Nanak-Degree-and-Post-Graduation.png"},
+{"title":"JAGSoM","url":"https://vkfoundations.org/wp-content/uploads/2025/11/JAGSoM.png"},
+{"title":"Khaja Bandanawaz University","url":"https://vkfoundations.org/wp-content/uploads/2025/11/Khaja-Bandanawaz-University.png"},
+{"title":"Kodagu University","url":"https://vkfoundations.org/wp-content/uploads/2025/11/Kodagu-University.png"},
+{"title":"Krishna Institute of Technology","url":"https://vkfoundations.org/wp-content/uploads/2025/11/Krishna-Institute-of-Technology.png"},
+{"title":"MIT Mysore","url":"https://vkfoundations.org/wp-content/uploads/2025/11/MIT-Mysore.png"},
+{"title":"New Horizon","url":"https://vkfoundations.org/wp-content/uploads/2025/11/New-Horizon-.png"},
+{"title":"PDACOE Gulbarga","url":"https://vkfoundations.org/wp-content/uploads/2025/11/PDACOE-Gulbarga.png"},
+{"title":"Raichur Agri University","url":"https://vkfoundations.org/wp-content/uploads/2025/11/Raichur-Agri-University.png"},
+{"title":"School of Ancient Wisdom","url":"https://vkfoundations.org/wp-content/uploads/2025/11/School-of-Ancient-wisdom.png"},
+{"title":"Sheshadripuram Education Trust","url":"https://vkfoundations.org/wp-content/uploads/2025/11/Sheshadripuram-Education-Trust.png"},
+{"title":"Shridevi Education","url":"https://vkfoundations.org/wp-content/uploads/2025/11/Shridevi-Education.png"},
+{"title":"SIT Tumkur","url":"https://vkfoundations.org/wp-content/uploads/2025/11/SIT-Tumkur.png"},
+{"title":"SJIT Chikballabur","url":"https://vkfoundations.org/wp-content/uploads/2025/11/SJIT-Chikballabur.jpg"},
+{"title":"JSS Chamtrajpete","url":"https://vkfoundations.org/wp-content/uploads/2025/11/JSS-Chamtrajpete.jpg"},
+{"title":"JSS Mysore","url":"https://vkfoundations.org/wp-content/uploads/2025/11/JSS-Mysore.jpg"},
+{"title":"Krupanidhi Group of Institutions","url":"https://vkfoundations.org/wp-content/uploads/2025/11/Krupanidhi-Group-of-Institutions.jpg"},
+{"title":"Sahyadri Institute Manglore","url":"https://vkfoundations.org/wp-content/uploads/2025/11/Sahyadri-Institute-Manglore.jpg"},
+{"title":"Presidency University","url":"https://vkfoundations.org/wp-content/uploads/2025/11/Presidency-University.jpg"},
+{"title":"AIT Chikmagalur","url":"https://vkfoundations.org/wp-content/uploads/2025/11/AIT-Chikmagalur.jpg"},
+{"title":"KLE","url":"https://vkfoundations.org/wp-content/uploads/2025/11/KLE.jpg"},
+{"title":"GMIT Davangere","url":"https://vkfoundations.org/wp-content/uploads/2025/11/GMIT-Davangere.jpg"},
+{"title":"Bapuji Davangere","url":"https://vkfoundations.org/wp-content/uploads/2025/11/Bapuji-Davangere.jpg"},
+{"title":"Nagarjuna Institute Chikkaballapur","url":"https://vkfoundations.org/wp-content/uploads/2025/11/Nagarjuna-Institute-Chikkaballapur.jpg"},
+{"title":"JNNC Shimoga","url":"https://vkfoundations.org/wp-content/uploads/2025/11/JNNC-Shimoga.jpg"},
+{"title":"First Grade College Vijaynagar","url":"https://vkfoundations.org/wp-content/uploads/2025/11/First-grade-college-Vijaynagar.jpg"},
+{"title":"Ginserv Nurturing Ventures","url":"https://vkfoundations.org/wp-content/uploads/2025/11/Ginserv-Nurturing-Ventures.jpg"},
+{"title":"Dayananda Sagar","url":"https://vkfoundations.org/wp-content/uploads/2025/11/Dayananda-Sagar.jpg"},
+{"title":"Akshaya Tumkur","url":"https://vkfoundations.org/wp-content/uploads/2025/11/Akshaya-Tumkur.jpg"},
+{"title":"Sapthagiri College of Engineer","url":"https://vkfoundations.org/wp-content/uploads/2025/11/Sapthagiri-College-of-Engineer.jpg"},
+{"title":"Soundarya Institute","url":"https://vkfoundations.org/wp-content/uploads/2025/11/Soundarya-Institute.jpg"},
+{"title":"Jain Institute of Technology Davangere","url":"https://vkfoundations.org/wp-content/uploads/2025/11/Jain-institute-of-technology-Davangere.jpg"},
+{"title":"AL-Ameen","url":"https://vkfoundations.org/wp-content/uploads/2025/11/AL-Ameen.jpg"},
+{"title":"RV Institute of Technology and Management","url":"https://vkfoundations.org/wp-content/uploads/2025/10/RVITM.jpg"},
+{"title":"RV Institute of Management","url":"https://vkfoundations.org/wp-content/uploads/2025/10/RVIM.jpg"},
+{"title":"RV College of Engineering (alt)","url":"https://vkfoundations.org/wp-content/uploads/2025/10/RVCT.jpg"},
+{"title":"KS Institute of Technology, Bangalore","url":"https://vkfoundations.org/wp-content/uploads/2025/10/ksit.jpg"},
+{"title":"S-VYASA Deemed to be University","url":"https://vkfoundations.org/wp-content/uploads/2025/11/S-VYASA-Deemed-to-be-University.jpg"},
+{"title":"Sammunati Foundation","url":"https://vkfoundations.org/wp-content/uploads/2025/11/Sammunati-Foundation.jpg"},
+{"title":"eVidyaloka","url":"https://vkfoundations.org/wp-content/uploads/2025/11/eVidyaloka.jpg"},
+{"title":"SVYM","url":"https://vkfoundations.org/wp-content/uploads/2025/11/SVYM.jpg"},
+{"title":"Sathya Sai Trust","url":"https://vkfoundations.org/wp-content/uploads/2025/11/Sathya-Sai-Trust.jpg"},
+{"title":"Selco Foundation","url":"https://vkfoundations.org/wp-content/uploads/2025/11/Selco-Foundation.jpg"},
+{"title":"Rotary Youth Leadership Awards","url":"https://vkfoundations.org/wp-content/uploads/2025/11/Rotary-Youth-Leadership-Awards.jpg"},
+{"title":"Action for Policy and Economic Growth","url":"https://vkfoundations.org/wp-content/uploads/2025/11/Action-for-Policy-and-Economic-Growth.jpg"},
+{"title":"Vikasana","url":"https://vkfoundations.org/wp-content/uploads/2025/11/Vikasana.jpg"},
+{"title":"First Grade Campus Ramanagar","url":"https://vkfoundations.org/wp-content/uploads/2025/11/First-Grade-Campus-Ramanagar.jpg"},
+{"title":"First Grade Campus Tumkur","url":"https://vkfoundations.org/wp-content/uploads/2025/11/First-Grade-Campus-Tumkur.jpg"},
+{"title":"Government Engineering College Challakere","url":"https://vkfoundations.org/wp-content/uploads/2025/11/Government-Engineering-College-Challakere.jpg"},
+{"title":"Government Engineering College Ramnagar","url":"https://vkfoundations.org/wp-content/uploads/2025/11/Government-Engineering-College-Ramnagar.jpg"},
+{"title":"Japan Tourism Agency","url":"http://vkfoundations.org/wp-content/uploads/2025/11/japan-tourism-agency.png"},
+{"title":"Ministry of Foreign Affairs Japan","url":"http://vkfoundations.org/wp-content/uploads/2025/11/ministry-of-foreign-affairs-japan.png"},
+{"title":"Japan International Cooperation Agency","url":"http://vkfoundations.org/wp-content/uploads/2025/11/japan-international-cooperation-agency.png"},
+{"title":"JTB Corporation","url":"http://vkfoundations.org/wp-content/uploads/2025/11/JTB-Corporation.png"},
+{"title":"Indian Institute of Corporate Affairs","url":"http://vkfoundations.org/wp-content/uploads/2025/11/indian-institute-of-corporate-affairs.png"},
+{"title":"IDFC","url":"http://vkfoundations.org/wp-content/uploads/2025/11/IDFC.png"},
+{"title":"Reliance Industries Limited","url":"http://vkfoundations.org/wp-content/uploads/2025/11/reliance-industries-limited.png"},
+{"title":"Bombay Stock Exchange","url":"http://vkfoundations.org/wp-content/uploads/2025/11/bombay-stock-exchange.png"}
+      ];
+
+      const grid = document.getElementById('logoGrid');
+      const lightbox = document.getElementById('logoLightbox');
+      const lbImg = document.getElementById('lbImg');
+      const lbTitle = document.getElementById('lbTitle');
+      const lbClose = document.getElementById('lbClose');
+
+      function createCard(item){
+        const card = document.createElement('div');
+        card.className = 'card';
+        const safeUrl = item.url.replace(/"/g, '&quot;');
+        const safeTitle = item.title.replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+        // Use data-* attributes for safe reference instead of inline JS string manipulation
+        card.innerHTML = `
+          <a href="index.html#" class="logo-link" data-url="${safeUrl}" aria-label="Open ${safeTitle}">
+            <div class="logo-wrap"><img src="https://economicgrowth-summit.com/${safeUrl}" alt="${safeTitle}" loading="lazy" onerror="this.src=placeholderDataURI();this.style.filter='grayscale(1)';"></div>
+          </a>
+          <div class="title">${safeTitle}</div>
+        `;
+        // attach click handler
+        card.querySelector('.logo-link').addEventListener('click', function(e){
+          e.preventDefault();
+          openLogoLightbox(this.dataset.url);
+        });
+        grid.appendChild(card);
+      }
+
+      function renderAll(){
+        grid.innerHTML = '';
+        logos.forEach(l => createCard(l));
+      }
+
+      function openLogoLightbox(url){
+        const found = logos.find(l => l.url === url);
+        lbImg.src = url;
+        lbImg.alt = found ? found.title : '';
+        lbTitle.textContent = found ? found.title : '';
+        lightbox.style.display = 'flex';
+        lightbox.setAttribute('aria-hidden','false');
+        lbClose.focus();
+      }
+
+      function closeLightbox(){
+        lightbox.style.display = 'none';
+        lightbox.setAttribute('aria-hidden','true');
+        lbImg.src = '';
+      }
+
+      lbClose.addEventListener('click', closeLightbox);
+      lightbox.addEventListener('click', function(e){ if(e.target === lightbox) closeLightbox(); });
+      document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && lightbox.style.display === 'flex') closeLightbox(); });
+
+      function placeholderDataURI(){
+        const svg = encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="400" height="150"><rect width="100%" height="100%" fill="#f3f4f6"/><text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" fill="#9aa0a6" font-family="Arial, sans-serif" font-size="14">Logo not available</text></svg>');
+        return 'data:image/svg+xml;charset=utf-8,' + svg;
+      }
+
+      // render
+      renderAll();
+
+      // expose open/close for legacy inline usage (not required)
+      window.openLogoLightbox = openLogoLightbox;
+      window.closeLogoLightbox = closeLightbox;
+
+    })();
+  </script>
+</section>
+
+
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h3 class="footer-title">Economic Growth Summit 2026</h3>
+                    <p class="mb-3" style="color: white;">Innovate, Elevate, Dominate: Powering India's State GDP Toward a 40-Trillion-Dollar Future by 2040</p>
+                    <div class="social-icons">
+                        <a href="index.html#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="index.html#"><i class="fab fa-twitter"></i></a>
+                        <a href="index.html#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="index.html#"><i class="fab fa-instagram"></i></a>
+                        <a href="index.html#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <h3 class="footer-title">Quick Links</h3>
+                    <ul class="footer-links">
+						<li><a href="index.html#home">Home</a></li>
+                        <li><a href="index.html#purpose">Purpose</a></li>
+                        <li><a href="index.html#pain-gains">Pain &amp; Gains</a></li>
+                        <li><a href="index.html#audience">Audience</a></li>
+                        <li><a href="index.html#usp">USPs</a></li>
+                        <li><a href="index.html#outline">Outline</a></li>
+                     <!--   <li><a href="#chief-patrons">Chief Patrons</a></li>
+                        <li><a href="#karnataka-leaders">Karnataka Leaders</a></li>
+                        <li><a href="#speakers">Proposed Speakers</a></li> -->
+                    </ul>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <h3 class="footer-title">Contact Information</h3>
+                    <ul class="footer-links" style="display: block;">
+                        <li style="margin-bottom: 12px;">
+                            <i class="fas fa-map-marker-alt me-2"></i>
+                            <span style="color: rgba(255, 255, 255, 0.7);">Bengaluru, India</span>
+                        </li>
+                        <li style="margin-bottom: 12px;">
+                            <i class="fas fa-envelope me-2"></i>
+                            <span style="color: rgba(255, 255, 255, 0.7);">contact@vkfoundations.org</span>
+                        </li>
+                        <li style="margin-bottom: 12px;">
+                            <i class="fas fa-phone me-2"></i>
+                            <span style="color: rgba(255, 255, 255, 0.7);">+91-080-3508 6588</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p style="color: white;">&copy; 2026 Economic Growth Summit. All Rights Reserved. Hosted by Vision Karnataka Foundation (VKF)</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Custom JavaScript -->
+    <script>
+        // Countdown Timer Functionality - FIXED
+        function updateCountdown() {
+            // Set the date we're counting down to (March 12, 2026)
+            const countDownDate = new Date("November 29, 2026 00:00:00").getTime();
+            
+            // Get today's date and time
+            const now = new Date().getTime();
+            
+            // Find the distance between now and the count down date
+            const distance = countDownDate - now;
+            
+            // Time calculations for days, hours, minutes and seconds
+            const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+            
+            // Display the result in the elements with id="days", "hours", "minutes", "seconds"
+            document.getElementById("days").innerHTML = days.toString().padStart(2, '0');
+            document.getElementById("hours").innerHTML = hours.toString().padStart(2, '0');
+            document.getElementById("minutes").innerHTML = minutes.toString().padStart(2, '0');
+            document.getElementById("seconds").innerHTML = seconds.toString().padStart(2, '0');
+            
+            // If the count down is finished, display a message
+            if (distance < 0) {
+                clearInterval(countdownInterval);
+                document.getElementById("days").innerHTML = "00";
+                document.getElementById("hours").innerHTML = "00";
+                document.getElementById("minutes").innerHTML = "00";
+                document.getElementById("seconds").innerHTML = "00";
+                
+                // Optionally display a message when countdown ends
+                const countdownContainer = document.querySelector('.countdown-timer');
+                countdownContainer.innerHTML = '<h3>The Economic Growth Summit 2026 has started!</h3>';
+            }
+        }
+        
+        // Update the countdown immediately
+        updateCountdown();
+        
+        // Update the countdown every 1 second
+        const countdownInterval = setInterval(updateCountdown, 1000);
+        
+        // Read More/Less Functionality
+        function toggleReadMore(contentId, button) {
+            const content = document.getElementById(contentId);
+            
+            if (content.classList.contains('expanded')) {
+                content.classList.remove('expanded');
+                button.innerHTML = '<i class="fas fa-chevron-down me-1"></i>Read More';
+            } else {
+                content.classList.add('expanded');
+                button.innerHTML = '<i class="fas fa-chevron-up me-1"></i>Read Less';
+            }
+        }
+        
+        // Smooth Scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    window.scrollTo({
+                        top: target.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+        
+        // Navbar Background on Scroll
+        window.addEventListener('scroll', function() {
+            const navbar = document.querySelector('.navbar');
+            if (window.scrollY > 50) {
+                navbar.style.padding = '10px 0';
+                navbar.style.boxShadow = '0 4px 20px rgba(0, 0, 0, 0.15)';
+            } else {
+                navbar.style.padding = '15px 0';
+                navbar.style.boxShadow = '0 4px 20px rgba(0, 0, 0, 0.1)';
+            }
+        });
+        
+        // Add active class to nav links on scroll
+        window.addEventListener('scroll', function() {
+            const sections = document.querySelectorAll('section');
+            const navLinks = document.querySelectorAll('.navbar-nav .nav-link');
+            
+            let current = '';
+            
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                if (scrollY >= (sectionTop - 200)) {
+                    current = section.getAttribute('id');
+                }
+            });
+            
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href').slice(1) === current) {
+                    link.classList.add('active');
+                }
+            });
+        });
+        
+        // Dark mode toggle functionality
+        const darkModeToggle = document.getElementById('darkModeToggle');
+        const body = document.body;
+        
+        // Check for saved user preference, if any, on load
+        if (localStorage.getItem('darkMode') === 'enabled') {
+            body.classList.add('dark-mode');
+            darkModeToggle.classList.add('active');
+            updateDarkModeIcon(true);
+        }
+        
+        darkModeToggle.addEventListener('click', function() {
+            if (body.classList.contains('dark-mode')) {
+                body.classList.remove('dark-mode');
+                darkModeToggle.classList.remove('active');
+                localStorage.setItem('darkMode', 'disabled');
+                updateDarkModeIcon(false);
+            } else {
+                body.classList.add('dark-mode');
+                darkModeToggle.classList.add('active');
+                localStorage.setItem('darkMode', 'enabled');
+                updateDarkModeIcon(true);
+            }
+        });
+        
+        function updateDarkModeIcon(isDarkMode) {
+            const icon = darkModeToggle.querySelector('i');
+            if (isDarkMode) {
+                icon.classList.remove('fa-sun');
+                icon.classList.add('fa-moon');
+            } else {
+                icon.classList.remove('fa-moon');
+                icon.classList.add('fa-sun');
+            }
+        }
+        
+        // Summit Outline Interactive Functionality - FIXED
+        document.addEventListener('DOMContentLoaded', function() {
+            // Get the filter buttons and the session modal elements
+            const filterButtons = document.querySelectorAll('.filter-btn');
+            const modal = document.getElementById('sessionModal');
+            const modalTitle = document.getElementById('modalTitle');
+            const modalTime = document.getElementById('modalTime');
+            const modalType = document.getElementById('modalType');
+            const modalDescription = document.getElementById('modalDescription');
+            const modalClose = document.getElementById('modalClose');
+
+            // Function to get the active tab pane
+            function getActiveTabPane() {
+                return document.querySelector('#outlineTabContent .tab-pane.active');
+            }
+
+            // Function to apply filter to the active tab
+            function applyFilter(filterValue) {
+                const activeTabPane = getActiveTabPane();
+                const sessionCards = activeTabPane.querySelectorAll('.agenda-session-card');
+                
+                sessionCards.forEach(card => {
+                    if (filterValue === 'all' || card.getAttribute('data-type') === filterValue) {
+                        card.style.display = 'block';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            }
+
+            // Function to reset filter for the active tab (show all)
+            function resetFilter() {
+                // Set the "All Sessions" button as active
+                filterButtons.forEach(btn => btn.classList.remove('active'));
+                document.querySelector('.filter-btn[data-filter="all"]').classList.add('active');
+                
+                // Apply filter with 'all'
+                applyFilter('all');
+            }
+
+            // Set up filter buttons
+            filterButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    // Remove active class from all buttons
+                    filterButtons.forEach(btn => btn.classList.remove('active'));
+                    // Add active class to clicked button
+                    this.classList.add('active');
+                    
+                    const filterValue = this.getAttribute('data-filter');
+                    applyFilter(filterValue);
+                });
+            });
+
+            // Function to set up modal for session cards
+            function setupModalForSessionCards(sessionCards) {
+                sessionCards.forEach(card => {
+                    // Remove any existing event listeners to avoid duplicates
+                    card.removeEventListener('click', handleSessionCardClick);
+                    // Add new event listener
+                    card.addEventListener('click', handleSessionCardClick);
+                });
+            }
+
+            // Handler for session card click
+            function handleSessionCardClick() {
+                const title = this.getAttribute('data-title');
+                const time = this.getAttribute('data-time');
+                const type = this.getAttribute('data-type');
+                const description = this.getAttribute('data-description');
+                
+                modalTitle.textContent = title;
+                modalTime.textContent = time;
+                modalType.textContent = type.charAt(0).toUpperCase() + type.slice(1);
+                modalType.className = 'session-modal-type ' + type;
+                modalDescription.textContent = description;
+                
+                modal.style.display = 'block';
+            }
+
+            // Set up modal for all session cards initially
+            const allSessionCards = document.querySelectorAll('.agenda-session-card');
+            setupModalForSessionCards(allSessionCards);
+
+            // Reset filter when a tab is shown
+            const tabTriggers = document.querySelectorAll('#outlineTab button[data-bs-toggle="tab"]');
+            tabTriggers.forEach(trigger => {
+                trigger.addEventListener('shown.bs.tab', function() {
+                    // Get the active tab pane
+                    const activeTabPane = getActiveTabPane();
+                    // Get session cards in the active tab
+                    const activeSessionCards = activeTabPane.querySelectorAll('.agenda-session-card');
+                    // Set up modal for these cards
+                    setupModalForSessionCards(activeSessionCards);
+                    // Reset filter
+                    resetFilter();
+                });
+            });
+
+            // Modal close events
+            modalClose.addEventListener('click', function() {
+                modal.style.display = 'none';
+            });
+            
+            window.addEventListener('click', function(event) {
+                if (event.target === modal) {
+                    modal.style.display = 'none';
+                }
+            });
+
+            // Initialize: reset filter for the initially active tab
+            resetFilter();
+        });
+    </script>
+</body>
+<script>'undefined'=== typeof _trfq || (window._trfq = []);'undefined'=== typeof _trfd && (window._trfd=[]),_trfd.push({'tccl.baseHost':'secureserver.net'},{'ap':'cpbh-mt'},{'server':'sg2plmcpnl486917'},{'dcenter':'sg2'},{'cp_id':'10975716'},{'cp_cl':'8'}) // Monitoring performance to make your website faster. If you want to opt-out, please contact web hosting support.</script><script src='traffic-assets/js/tccl.min.js'></script></html>
