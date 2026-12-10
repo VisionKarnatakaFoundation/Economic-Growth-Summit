@@ -1,6 +1,11 @@
 name: Import Economic Growth Summit website
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/mirror.sh'
+      - '.github/workflows/import-site.yml'
 permissions:
   contents: write
 concurrency:
